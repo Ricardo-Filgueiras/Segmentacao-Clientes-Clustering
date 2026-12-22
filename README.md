@@ -1,65 +1,65 @@
-# 🎯 Segmentação de Clientes: Do Registro Bruto à Inteligência de Personas
+# Segmentação de Clientes: Do Registro Bruto à Inteligência de Personas
 
 [![Python](https://img.shields.io/badge/Python-3.13-blue)](https://www.python.org/)
 [![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Machine%20Learning-orange)](https://scikit-learn.org/)
 [![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-lightgrey)](https://pandas.pydata.org/)
 [![Status](https://img.shields.io/badge/Status-Concluído-green)](#)
 
-## 📖 A História do Projeto
+## A História do Projeto
 No varejo moderno, dados são abundantes, mas o conhecimento é escasso. Tratar cada cliente como um número médio em uma planilha é um erro estratégico que corrói a margem de lucro e ignora o comportamento humano.
 
 Este projeto não é apenas uma aplicação de algoritmos; é um **framework de descoberta**. Através de uma jornada em 8 capítulos (notebooks), transformamos registros anônimos de vendas em histórias de consumidores reais, permitindo que o time de marketing pare de "atirar para todos os lados" e passe a agir com precisão cirúrgica. A segunda metade da jornada leva essa análise para o mapa: onde estão os clientes e como dividi-los em territórios e carteiras.
 
 ---
 
-## 🚀 A Jornada Analítica (Storytelling)
+## A Jornada Analítica (Storytelling)
 
-### 🧱 Capítulo 1: O Alicerce (ETL & Engenharia)
+### Capítulo 1: O Alicerce (ETL & Engenharia)
 Nesta fase, focamos em dar contexto aos dados. Unificamos tabelas isoladas de Produtos, Clientes e Vendas para criar um "Dataset Mestre". 
 - **O que fizemos:** Criamos variáveis como *Idade do Cliente*, *Tempo de Casa (Tenure)* e *Sensibilidade Promocional*.
 - **Insight:** Transformar IDs anônimos em perfis enriquecidos com localização e preferências de categoria.
 
-### 📊 Capítulo 2: A Métrica de Ouro (RFM)
+### Capítulo 2: A Métrica de Ouro (RFM)
 Aqui, traduzimos comportamento em números comparáveis através da metodologia **RFM**:
 - **Recência (R):** Há quanto tempo ele não aparece?
 - **Frequência (F):** Com que constância ele confia na marca?
 - **Valor Monetário (M):** Qual o retorno financeiro total?
 - **O que fizemos:** Tratamento agressivo de *Outliers* (removendo "baleias" que distorciam a média) e normalização de escalas via `StandardScaler`.
 
-### 🧠 Capítulo 3: O Nascimento das Personas (Clustering)
+### Capítulo 3: O Nascimento das Personas (Clustering)
 Utilizando o algoritmo **K-Means** e o *Método do Cotovelo*, identificamos os agrupamentos naturais da base.
 - **O que fizemos:** Definimos 3 grupos estratégicos (Campeões, Potenciais e Hibernando).
 - **Insight:** Verificamos que os números contam uma história de engajamento que vai muito além do simples "gastou muito".
 
-### 🧪 Capítulo 4: Além do Financeiro (Spinoff Experimental)
+### Capítulo 4: Além do Financeiro (Spinoff Experimental)
 Expandimos a visão para incluir dados **Psicográficos**.
 - **O que fizemos:** Adicionamos *Idade* e *Sensibilidade a Descontos* ao modelo.
 - **Descoberta:** Identificamos o "VIP Sensível" — clientes que gastam muito, mas exigem mimos exclusivos para manter a fidelidade.
 
-### 🌎 Capítulo 5: Personas no Território
+### Capítulo 5: Personas no Território
 Cruzamos as personas com a localização dos clientes.
 - **O que fizemos:** Análise por estado e cidade, com faturamento regional e concentração de cada persona.
 
-### 🗺️ Capítulo 6: Segmentação Geográfica
+### Capítulo 6: Segmentação Geográfica
 Usamos apenas as coordenadas para encontrar agrupamentos no mapa.
 - **O que fizemos:** Mapas interativos, DBSCAN (raio de 50 km) e K-Means com número fixo de regiões.
 - **Insight:** O DBSCAN encontrou 8 aglomerados, um por cidade. O K-Means formou 4 regiões desiguais: a maior tem 3,7× os clientes da menor.
 
-### 🧭 Capítulo 7: Territórios Equilibrados
+### Capítulo 7: Territórios Equilibrados
 Juntamos cidades inteiras em territórios comerciais com carga parecida.
 - **O que fizemos:** Avaliamos as 1.701 divisões possíveis e escolhemos a de menor distância entre as que têm desvio de até 15% em clientes e receita.
 - **Resultado:** RS + SC, PR + SP, RJ + MG e GO + BA, com desvio máximo de 12%. O custo é uma distância média maior (265 km, contra 166 km) e 183 clientes trocando de responsável.
 
-### 📍 Capítulo 8: Carteiras por Localização
+### Capítulo 8: Carteiras por Localização
 Descemos ao endereço: clientes próximos ficam com o mesmo responsável.
 - **O que fizemos:** Dividimos cada aglomerado em zonas compactas, com cerca de 30 clientes por carteira.
 - **Resultado:** 16 carteiras, duas por cidade, com 26 a 37 clientes e distância média de 4,2 km ao centro.
 
-> ⚠️ A base incluída é simulada: os resultados demonstram o método, não conclusões de negócio. As distâncias são em linha reta.
+> A base incluída é simulada: os resultados demonstram o método, não conclusões de negócio. As distâncias são em linha reta.
 
 ---
 
-## 🖥️ Apresentação
+## Apresentação
 
 O arquivo [`apresentar.html`](apresentar.html) resume a parte geográfica em 11 slides. Baixe e abra no navegador (precisa de internet).
 
@@ -67,17 +67,17 @@ O slide 10 mostra o mapa das carteiras na janela inteira, com botões de zoom po
 
 ---
 
-## 👥 Meet the Personas: Matriz de Ação
+## Meet the Personas: Matriz de Ação
 
 | Persona | Gatilho de Negócio | Ação Recomendada | Canal de Comunicação |
 | :--- | :--- | :--- | :--- |
-| **🥇 Campeões (VIPs)** | Valor Monetário Alto + Recência Baixa | Programa de Fidelidade e Acesso Antecipado. | WhatsApp VIP / Concierge |
-| **🚀 Potenciais** | Frequência em crescimento + Recência Baixa | Cupom para 2ª/3ª compra e Cross-sell. | Notificação Push / E-mail |
-| **💤 Hibernando** | Recência aumentando (>30 dias) | Campanha "Sentimos sua falta" com desconto agressivo. | E-mail Marketing / SMS |
+| **Campeões (VIPs)** | Valor Monetário Alto + Recência Baixa | Programa de Fidelidade e Acesso Antecipado. | WhatsApp VIP / Concierge |
+| **Potenciais** | Frequência em crescimento + Recência Baixa | Cupom para 2ª/3ª compra e Cross-sell. | Notificação Push / E-mail |
+| **Hibernando** | Recência aumentando (>30 dias) | Campanha "Sentimos sua falta" com desconto agressivo. | E-mail Marketing / SMS |
 
 ---
 
-## 🛠️ Stack Tecnológica
+## Stack Tecnológica
 
 - **Linguagem:** Python 3.13
 - **Análise de Dados:** Pandas, NumPy
@@ -88,7 +88,7 @@ O slide 10 mostra o mapa das carteiras na janela inteira, com botões de zoom po
 
 ---
 
-## ⚙️ Como Executar
+## Como Executar
 
 1. **Clone o repositório:**
    ```bash
@@ -130,7 +130,7 @@ Ficam em `data/`, ou na pasta definida em `PASTA_DADOS`:
 
 ---
 
-## 🔄 Como Usar com Outro Dataset
+## Como Usar com Outro Dataset
 
 1. Coloque os arquivos em uma pasta, por exemplo `data/mydata/` (fora do Git):
 
@@ -147,7 +147,7 @@ Use `cliente_id` único, coordenadas em graus decimais e `preco_praticado` unit�
 
 Se faltar uma coluna ou houver valores inválidos, o Notebook 01 para e lista os problemas. A apresentação (`apresentar.html`) não é atualizada automaticamente.
 
-> ⚠️ Com dados reais, os notebooks salvam nomes e localização de clientes nas saídas. Limpe as saídas antes de commitar. Também não commite `apresentar.html` com dados reais: ele guarda os clientes dentro do próprio arquivo.
+> Com dados reais, os notebooks salvam nomes e localização de clientes nas saídas. Limpe as saídas antes de commitar. Também não commite `apresentar.html` com dados reais: ele guarda os clientes dentro do próprio arquivo.
 
 ---
 *Desenvolvido como um estudo de caso prático para Marketing Analytics e Data Science.*
