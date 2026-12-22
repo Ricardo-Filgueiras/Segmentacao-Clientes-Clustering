@@ -1,0 +1,501 @@
+cliente_id,nome,cidade,estado,cep,latitude,longitude,aglomerado,carteira,dist_centro_km,receita,Persona
+CUST-1000,Gisele Souza,Florianópolis,SC,88020-280,-27.59545,-48.548985,Florianópolis,Florianópolis 2,8.9,500.67,Campeões
+CUST-1001,Gisele Santos,Curitiba,PR,80020-160,-25.430712,-49.270481,Curitiba,Curitiba 2,3.36,700.57,Campeões
+CUST-1002,Hugo Rodrigues,Porto Alegre,RS,90619-900,-30.049195,-51.178829,Porto Alegre,Porto Alegre 1,2.28,246.12,Potenciais
+CUST-1003,Fabio Santos,Rio de Janeiro,RJ,22610-010,-22.997021,-43.261233,Rio de Janeiro,Rio de Janeiro 2,1.74,619.02,Potenciais
+CUST-1004,Fabio Pereira,Rio de Janeiro,RJ,20241-070,-22.91122,-43.17946,Rio de Janeiro,Rio de Janeiro 1,1.14,454.61,Potenciais
+CUST-1005,Carla Souza,Florianópolis,SC,88048-100,-27.652181,-48.486925,Florianópolis,Florianópolis 2,2.79,638.52,Hibernando
+CUST-1006,Iara Ferreira,Rio de Janeiro,RJ,22610-010,-22.997138,-43.260461,Rio de Janeiro,Rio de Janeiro 2,1.76,520.87,Potenciais
+CUST-1007,João Silva,Salvador,BA,40026-160,-12.971925,-38.510962,Salvador,Salvador 1,4.08,883.8,Hibernando
+CUST-1008,Gisele Souza,São Paulo,SP,02055-000,-23.516332,-46.624117,São Paulo,São Paulo 1,4.06,645.74,Campeões
+CUST-1009,Diego Santos,Curitiba,PR,82810-080,-25.456503,-49.23754,Curitiba,Curitiba 2,4.8,478.81,Potenciais
+CUST-1010,Fabio Pereira,Rio de Janeiro,RJ,20241-110,-22.915276,-43.177813,Rio de Janeiro,Rio de Janeiro 1,0.8,1015.26,Campeões
+CUST-1011,Diego Costa,São Paulo,SP,01282-000,-23.518444,-46.668989,São Paulo,São Paulo 1,1.52,458.77,Campeões
+CUST-1012,Hugo Pereira,Rio de Janeiro,RJ,22070-011,-22.988725,-43.185287,Rio de Janeiro,Rio de Janeiro 2,8.08,337.44,Potenciais
+CUST-1013,Iara Souza,Salvador,BA,41830-000,-13.0037,-38.489353,Salvador,Salvador 1,4.58,825.4,Campeões
+CUST-1014,Ana Silva,Goiânia,GO,74884-010,-16.740249,-49.256078,Goiânia,Goiânia 2,3.98,116.65,Potenciais
+CUST-1015,Carla Silva,Florianópolis,SC,88066-000,-27.713313,-48.495658,Florianópolis,Florianópolis 2,5.28,471.21,Potenciais
+CUST-1016,João Ferreira,Goiânia,GO,74040-070,-16.685586,-49.264859,Goiânia,Goiânia 1,0.51,1480.13,Campeões
+CUST-1017,Bruno Silva,Florianópolis,SC,88058-001,-27.520565,-48.388208,Florianópolis,Florianópolis 1,6.8,244.9,Hibernando
+CUST-1018,Carla Souza,Belo Horizonte,MG,31365-000,-19.857077,-43.984593,Belo Horizonte,Belo Horizonte 1,4.93,864.96,Hibernando
+CUST-1019,Elena Ferreira,Salvador,BA,40026-160,-12.969462,-38.510229,Salvador,Salvador 1,3.97,167.02,Hibernando
+CUST-1020,Gisele Oliveira,Curitiba,PR,80020-160,-25.428814,-49.268144,Curitiba,Curitiba 2,3.65,1168.79,Campeões
+CUST-1021,Carla Ferreira,Curitiba,PR,80020-070,-25.430709,-49.269283,Curitiba,Curitiba 2,3.42,1374.85,Campeões
+CUST-1022,Elena Ferreira,Curitiba,PR,80010-200,-25.423859,-49.266429,Curitiba,Curitiba 2,4.22,399.8,Hibernando
+CUST-1023,Gisele Oliveira,Florianópolis,SC,88020-040,-27.594056,-48.553063,Florianópolis,Florianópolis 2,9.22,163.7,Hibernando
+CUST-1024,Iara Pereira,Curitiba,PR,82510-070,-25.387743,-49.247513,Curitiba,Curitiba 1,3.85,970.88,Campeões
+CUST-1025,João Ferreira,São Paulo,SP,01426-001,-23.562218,-46.669012,São Paulo,São Paulo 2,4.62,518.33,Hibernando
+CUST-1026,Iara Oliveira,Salvador,BA,40140-130,-13.009624,-38.531196,Salvador,Salvador 2,2.16,503.01,Hibernando
+CUST-1027,Fabio Rodrigues,Rio de Janeiro,RJ,20081-240,-22.896639,-43.177009,Rio de Janeiro,Rio de Janeiro 1,2.77,123.49,Hibernando
+CUST-1028,Hugo Ferreira,São Paulo,SP,04301-905,-23.650068,-46.616635,São Paulo,São Paulo 2,8.5,357.02,Hibernando
+CUST-1029,Diego Silva,Salvador,BA,40026-010,-12.971578,-38.51011,Salvador,Salvador 1,3.99,79.15,Potenciais
+CUST-1030,Bruno Oliveira,São Paulo,SP,02377-000,-23.47035,-46.623073,São Paulo,São Paulo 1,5.65,153.95,Potenciais
+CUST-1031,Bruno Santos,São Paulo,SP,01308-090,-23.570372,-46.633496,São Paulo,São Paulo 2,0.9,569.4,Potenciais
+CUST-1032,Carla Costa,Porto Alegre,RS,90430-000,-30.024034,-51.197716,Porto Alegre,Porto Alegre 1,1.24,178.41,Potenciais
+CUST-1033,Gisele Souza,Goiânia,GO,74825-440,-16.706728,-49.26082,Goiânia,Goiânia 2,1.28,566.37,Potenciais
+CUST-1034,Elena Souza,São Paulo,SP,01019-900,-23.545851,-46.641266,São Paulo,São Paulo 2,3.52,889.89,Campeões
+CUST-1035,Iara Souza,Curitiba,PR,81530-000,-25.483913,-49.252199,Curitiba,Curitiba 2,4.42,831.83,Campeões
+CUST-1036,Diego Oliveira,Salvador,BA,41940-000,-13.006806,-38.499719,Salvador,Salvador 2,2.68,139.4,Potenciais
+CUST-1037,Diego Silva,São Paulo,SP,01120-010,-23.534534,-46.634495,São Paulo,São Paulo 1,4.24,1163.55,Campeões
+CUST-1038,Iara Silva,Salvador,BA,41635-185,-12.942377,-38.376676,Salvador,Salvador 1,10.84,1291.69,Campeões
+CUST-1039,João Rodrigues,Goiânia,GO,74680-030,-16.717985,-49.248071,Goiânia,Goiânia 2,2.84,335.05,Potenciais
+CUST-1040,Elena Pereira,Belo Horizonte,MG,31270-050,-19.874715,-43.953099,Belo Horizonte,Belo Horizonte 1,1.89,758.54,Campeões
+CUST-1041,Carla Souza,São Paulo,SP,08295-005,-23.544128,-46.473624,São Paulo,São Paulo 2,15.84,845.41,Campeões
+CUST-1042,Hugo Souza,Goiânia,GO,74680-030,-16.718176,-49.248656,Goiânia,Goiânia 2,2.79,352.83,Campeões
+CUST-1043,Iara Oliveira,Porto Alegre,RS,90035-140,-30.038092,-51.218064,Porto Alegre,Porto Alegre 1,2.14,553.57,Potenciais
+CUST-1044,Carla Rodrigues,São Paulo,SP,01282-000,-23.519249,-46.670119,São Paulo,São Paulo 1,1.66,393.99,Hibernando
+CUST-1045,Elena Rodrigues,São Paulo,SP,04301-012,-23.641755,-46.623354,São Paulo,São Paulo 2,7.53,181.25,Potenciais
+CUST-1046,Ana Rodrigues,Porto Alegre,RS,90430-000,-30.024196,-51.197585,Porto Alegre,Porto Alegre 1,1.22,926.08,Campeões
+CUST-1047,Fabio Costa,Rio de Janeiro,RJ,22290-160,-22.953261,-43.165496,Rio de Janeiro,Rio de Janeiro 1,3.98,732.44,Campeões
+CUST-1048,Elena Costa,Belo Horizonte,MG,32220-000,-20.017643,-44.031896,Belo Horizonte,Belo Horizonte 2,12.69,794.05,Campeões
+CUST-1049,Diego Oliveira,Porto Alegre,RS,90110-250,-30.065246,-51.234622,Porto Alegre,Porto Alegre 2,3.2,1169.69,Campeões
+CUST-1050,Elena Costa,Florianópolis,SC,88020-280,-27.596819,-48.549527,Florianópolis,Florianópolis 2,8.79,884.76,Campeões
+CUST-1051,Ana Costa,Curitiba,PR,82300-060,-25.375464,-49.311455,Curitiba,Curitiba 1,3.32,879.71,Campeões
+CUST-1052,Elena Rodrigues,São Paulo,SP,01120-080,-23.543222,-46.638959,São Paulo,São Paulo 2,3.69,69.18,Potenciais
+CUST-1053,João Ferreira,Goiânia,GO,74055-140,-16.691562,-49.264525,Goiânia,Goiânia 2,2.05,1331.74,Campeões
+CUST-1054,Bruno Rodrigues,Rio de Janeiro,RJ,22631-050,-22.990057,-43.273348,Rio de Janeiro,Rio de Janeiro 2,1.36,519.19,Potenciais
+CUST-1055,Bruno Santos,Goiânia,GO,74645-000,-16.704372,-49.269119,Goiânia,Goiânia 2,0.57,907.38,Hibernando
+CUST-1056,Gisele Pereira,São Paulo,SP,01120-010,-23.532595,-46.631608,São Paulo,São Paulo 1,4.29,679.03,Campeões
+CUST-1057,Hugo Pereira,Florianópolis,SC,88066-000,-27.737288,-48.507757,Florianópolis,Florianópolis 2,7.78,410.99,Potenciais
+CUST-1058,Diego Silva,Belo Horizonte,MG,30315-970,-19.972991,-43.928766,Belo Horizonte,Belo Horizonte 2,3.39,37.74,Sem persona
+CUST-1059,Gisele Ferreira,Salvador,BA,40026-160,-12.970616,-38.509542,Salvador,Salvador 1,3.91,523.74,Potenciais
+CUST-1060,Fabio Oliveira,Porto Alegre,RS,90690-000,-30.059991,-51.172766,Porto Alegre,Porto Alegre 1,3.56,688.04,Hibernando
+CUST-1061,Ana Souza,Florianópolis,SC,88020-410,-27.58262,-48.54157,Florianópolis,Florianópolis 1,10.48,690.63,Campeões
+CUST-1062,Ana Rodrigues,Salvador,BA,40025-010,-12.973419,-38.50925,Salvador,Salvador 1,3.94,596.61,Campeões
+CUST-1063,Diego Costa,Belo Horizonte,MG,31010-390,-19.922618,-43.918174,Belo Horizonte,Belo Horizonte 2,3.24,975.31,Campeões
+CUST-1064,Gisele Rodrigues,Porto Alegre,RS,90420-160,-30.049257,-51.198744,Porto Alegre,Porto Alegre 1,1.6,435.83,Hibernando
+CUST-1065,Carla Silva,Salvador,BA,40140-100,-13.011311,-38.531081,Salvador,Salvador 2,2.32,367.82,Hibernando
+CUST-1066,João Pereira,Curitiba,PR,82210-180,-25.44224,-49.234218,Curitiba,Curitiba 2,5.42,504.3,Potenciais
+CUST-1067,Elena Silva,Goiânia,GO,74130-010,-16.699035,-49.271065,Goiânia,Goiânia 2,1.04,723.0,Potenciais
+CUST-1068,Fabio Rodrigues,Salvador,BA,40020-010,-12.978282,-38.518083,Salvador,Salvador 2,1.69,399.75,Hibernando
+CUST-1069,Elena Costa,Goiânia,GO,74000-100,-16.682146,-49.255311,Goiânia,Goiânia 1,0.59,867.72,Campeões
+CUST-1070,Carla Pereira,Salvador,BA,40020-010,-12.978607,-38.520014,Salvador,Salvador 2,1.64,1047.52,Campeões
+CUST-1071,Ana Costa,Rio de Janeiro,RJ,22221-040,-22.926285,-43.176994,Rio de Janeiro,Rio de Janeiro 1,0.8,85.97,Potenciais
+CUST-1072,João Rodrigues,Porto Alegre,RS,90010-150,-30.030051,-51.227075,Porto Alegre,Porto Alegre 2,0.89,464.19,Potenciais
+CUST-1073,Elena Ferreira,Curitiba,PR,82510-070,-25.38823,-49.247025,Curitiba,Curitiba 1,3.89,1295.19,Campeões
+CUST-1074,João Santos,Florianópolis,SC,88062-300,-27.590937,-48.429587,Florianópolis,Florianópolis 1,7.76,947.31,Campeões
+CUST-1075,Diego Rodrigues,Curitiba,PR,82300-060,-25.374982,-49.313687,Curitiba,Curitiba 1,3.54,454.07,Potenciais
+CUST-1076,Hugo Souza,Florianópolis,SC,88063-000,-27.69937,-48.471772,Florianópolis,Florianópolis 2,5.14,1234.87,Campeões
+CUST-1077,Carla Silva,Florianópolis,SC,88064-001,-27.765784,-48.548641,Florianópolis,Florianópolis 2,11.61,322.64,Hibernando
+CUST-1078,Bruno Pereira,Rio de Janeiro,RJ,22070-011,-22.987923,-43.186373,Rio de Janeiro,Rio de Janeiro 2,7.96,454.74,Potenciais
+CUST-1079,Hugo Pereira,Salvador,BA,40015-000,-12.9726,-38.515444,Salvador,Salvador 2,2.37,741.62,Hibernando
+CUST-1080,Diego Santos,Goiânia,GO,74040-070,-16.686606,-49.263735,Goiânia,Goiânia 1,0.44,54.06,Potenciais
+CUST-1081,Diego Silva,Goiânia,GO,74605-050,-16.690616,-49.256731,Goiânia,Goiânia 1,0.78,946.67,Campeões
+CUST-1082,Carla Silva,Salvador,BA,40170-010,-13.012783,-38.518843,Salvador,Salvador 2,2.17,607.22,Campeões
+CUST-1083,Elena Souza,Belo Horizonte,MG,31365-000,-19.857524,-43.98246,Belo Horizonte,Belo Horizonte 1,4.76,62.24,Potenciais
+CUST-1084,Iara Costa,Florianópolis,SC,88061-400,-27.568964,-48.426649,Florianópolis,Florianópolis 1,5.68,1771.95,Sem persona
+CUST-1085,Carla Silva,Salvador,BA,41940-000,-13.009447,-38.501815,Salvador,Salvador 2,2.68,1338.34,Campeões
+CUST-1086,Diego Oliveira,Curitiba,PR,80020-090,-25.425911,-49.271449,Curitiba,Curitiba 2,3.81,641.17,Potenciais
+CUST-1087,Iara Souza,Goiânia,GO,74250-040,-16.68869,-49.254508,Goiânia,Goiânia 1,0.77,220.85,Potenciais
+CUST-1088,Iara Ferreira,Porto Alegre,RS,91791-440,-30.056465,-51.16458,Porto Alegre,Porto Alegre 1,3.85,86.93,Potenciais
+CUST-1089,João Pereira,Rio de Janeiro,RJ,20241-085,-22.912142,-43.179743,Rio de Janeiro,Rio de Janeiro 1,1.03,326.36,Potenciais
+CUST-1090,Iara Santos,Salvador,BA,40015-000,-12.973017,-38.514549,Salvador,Salvador 2,2.34,1361.1,Campeões
+CUST-1091,Hugo Santos,Florianópolis,SC,88054-400,-27.429359,-48.465018,Florianópolis,Florianópolis 1,10.72,65.58,Potenciais
+CUST-1092,Elena Costa,Porto Alegre,RS,90010-181,-30.032567,-51.230892,Porto Alegre,Porto Alegre 2,0.46,217.46,Hibernando
+CUST-1093,Diego Silva,Curitiba,PR,80010-200,-25.425685,-49.263647,Curitiba,Curitiba 2,4.18,1380.65,Sem persona
+CUST-1094,Fabio Souza,Belo Horizonte,MG,31365-450,-19.862256,-43.965128,Belo Horizonte,Belo Horizonte 1,3.43,715.9,Hibernando
+CUST-1095,João Santos,Rio de Janeiro,RJ,22070-011,-22.989353,-43.188701,Rio de Janeiro,Rio de Janeiro 2,7.74,904.61,Campeões
+CUST-1096,João Souza,Florianópolis,SC,88058-001,-27.43161,-48.393876,Florianópolis,Florianópolis 1,12.15,714.09,Potenciais
+CUST-1097,Iara Ferreira,Porto Alegre,RS,90619-900,-30.046785,-51.179767,Porto Alegre,Porto Alegre 1,2.04,865.09,Campeões
+CUST-1098,Elena Costa,Florianópolis,SC,88040-900,-27.59995,-48.520259,Florianópolis,Florianópolis 1,10.37,203.55,Potenciais
+CUST-1099,Elena Rodrigues,Curitiba,PR,82300-060,-25.376293,-49.312135,Curitiba,Curitiba 1,3.32,708.06,Potenciais
+CUST-1100,Carla Oliveira,São Paulo,SP,04094-050,-23.587941,-46.656823,São Paulo,São Paulo 2,3.54,943.71,Campeões
+CUST-1101,Ana Pereira,São Paulo,SP,01120-000,-23.53463,-46.633084,São Paulo,São Paulo 1,4.35,231.53,Potenciais
+CUST-1102,João Rodrigues,Goiânia,GO,74000-040,-16.684675,-49.261391,Goiânia,Goiânia 1,0.12,29.93,Potenciais
+CUST-1103,João Souza,Rio de Janeiro,RJ,22070-011,-22.969737,-43.181971,Rio de Janeiro,Rio de Janeiro 1,5.41,858.05,Campeões
+CUST-1104,Elena Silva,São Paulo,SP,05161-000,-23.453407,-46.767186,São Paulo,São Paulo 1,12.2,199.72,Potenciais
+CUST-1105,Elena Souza,Florianópolis,SC,88020-410,-27.582693,-48.541415,Florianópolis,Florianópolis 1,10.48,650.19,Campeões
+CUST-1106,Fabio Santos,Rio de Janeiro,RJ,22460-030,-22.965819,-43.223677,Rio de Janeiro,Rio de Janeiro 2,4.46,24.51,Hibernando
+CUST-1107,João Rodrigues,Goiânia,GO,74275-000,-16.728434,-49.280318,Goiânia,Goiânia 2,2.39,1231.69,Campeões
+CUST-1108,Ana Costa,Belo Horizonte,MG,30130-010,-19.929319,-43.932205,Belo Horizonte,Belo Horizonte 2,1.79,518.31,Hibernando
+CUST-1109,Elena Santos,São Paulo,SP,01426-001,-23.564061,-46.668982,São Paulo,São Paulo 2,4.56,14.15,Potenciais
+CUST-1110,Ana Santos,Curitiba,PR,80410-120,-25.412565,-49.261173,Curitiba,Curitiba 1,3.2,194.11,Potenciais
+CUST-1111,Ana Pereira,Salvador,BA,40015-080,-12.975327,-38.510956,Salvador,Salvador 2,2.24,657.31,Potenciais
+CUST-1112,Elena Pereira,Florianópolis,SC,88058-100,-27.408884,-48.379671,Florianópolis,Florianópolis 1,15.04,950.03,Campeões
+CUST-1113,Iara Costa,Porto Alegre,RS,90010-050,-30.029056,-51.227025,Porto Alegre,Porto Alegre 2,0.98,64.78,Potenciais
+CUST-1114,Ana Silva,Goiânia,GO,74000-010,-16.682249,-49.259003,Goiânia,Goiânia 1,0.28,786.35,Campeões
+CUST-1115,Gisele Santos,São Paulo,SP,08295-005,-23.547495,-46.4751,São Paulo,São Paulo 2,15.62,600.3,Campeões
+CUST-1116,Fabio Souza,São Paulo,SP,05435-000,-23.557298,-46.690944,São Paulo,São Paulo 1,6.39,197.76,Potenciais
+CUST-1117,Gisele Ferreira,Belo Horizonte,MG,32220-000,-20.017682,-44.032838,Belo Horizonte,Belo Horizonte 2,12.77,1088.43,Campeões
+CUST-1118,Gisele Costa,Rio de Janeiro,RJ,22290-160,-22.952756,-43.164974,Rio de Janeiro,Rio de Janeiro 1,3.95,411.03,Potenciais
+CUST-1119,Bruno Costa,Porto Alegre,RS,90820-000,-30.051297,-51.240819,Porto Alegre,Porto Alegre 2,1.83,299.2,Potenciais
+CUST-1120,Ana Rodrigues,Belo Horizonte,MG,31270-050,-19.874073,-43.951971,Belo Horizonte,Belo Horizonte 1,1.98,1589.7,Campeões
+CUST-1121,Ana Pereira,Rio de Janeiro,RJ,20531-590,-22.931852,-43.288912,Rio de Janeiro,Rio de Janeiro 2,6.1,559.57,Potenciais
+CUST-1122,Ana Souza,Florianópolis,SC,88062-400,-27.646445,-48.450209,Florianópolis,Florianópolis 2,6.28,180.78,Potenciais
+CUST-1123,Bruno Pereira,Belo Horizonte,GO,30160-010,-19.916586,-43.930592,Belo Horizonte,Belo Horizonte 1,3.77,202.94,Sem persona
+CUST-1124,Iara Ferreira,Goiânia,GO,74605-220,-16.693745,-49.263981,Goiânia,Goiânia 2,1.86,64.18,Hibernando
+CUST-1125,Diego Rodrigues,Florianópolis,SC,88048-100,-27.652189,-48.48555,Florianópolis,Florianópolis 2,2.89,840.94,Campeões
+CUST-1126,Bruno Pereira,Rio de Janeiro,RJ,22420-030,-22.985743,-43.198474,Rio de Janeiro,Rio de Janeiro 2,6.7,66.04,Sem persona
+CUST-1127,João Pereira,São Paulo,SP,01153-000,-23.529038,-46.661119,São Paulo,São Paulo 1,2.54,216.23,Potenciais
+CUST-1128,João Costa,Belo Horizonte,GO,31017-900,-19.889049,-43.963605,Belo Horizonte,Belo Horizonte 1,0.94,447.22,Hibernando
+CUST-1129,Iara Santos,Porto Alegre,RS,90430-000,-30.022353,-51.19789,Porto Alegre,Porto Alegre 1,1.43,398.8,Potenciais
+CUST-1130,Ana Santos,Florianópolis,SC,88062-480,-27.577515,-48.446217,Florianópolis,Florianópolis 1,5.88,0.0,Sem persona
+CUST-1131,Diego Ferreira,Curitiba,PR,82300-060,-25.376069,-49.310638,Curitiba,Curitiba 1,3.22,27.26,Hibernando
+CUST-1132,Gisele Costa,Belo Horizonte,MG,30110-030,-19.921134,-43.937437,Belo Horizonte,Belo Horizonte 1,3.76,210.24,Potenciais
+CUST-1133,Hugo Oliveira,Salvador,BA,41810-500,-13.025675,-38.474586,Salvador,Salvador 1,6.7,398.87,Potenciais
+CUST-1134,Bruno Santos,São Paulo,SP,01506-000,-23.558267,-46.637154,São Paulo,São Paulo 2,2.11,881.36,Campeões
+CUST-1135,Gisele Pereira,Porto Alegre,RS,90820-000,-30.049923,-51.241151,Porto Alegre,Porto Alegre 2,1.71,1310.25,Campeões
+CUST-1136,João Costa,São Paulo,SP,02055-000,-23.515408,-46.624125,São Paulo,São Paulo 1,4.03,200.78,Potenciais
+CUST-1137,Diego Santos,Curitiba,PR,82820-020,-25.526388,-49.310535,Curitiba,Curitiba 2,8.04,1359.47,Campeões
+CUST-1138,Fabio Santos,Rio de Janeiro,RJ,22610-010,-22.998398,-43.262805,Rio de Janeiro,Rio de Janeiro 2,1.87,1019.83,Campeões
+CUST-1139,Iara Pereira,Belo Horizonte,GO,30710-060,-19.908342,-43.948208,Belo Horizonte,Belo Horizonte 1,1.99,466.66,Potenciais
+CUST-1140,Hugo Oliveira,Porto Alegre,RS,90010-150,-30.030843,-51.226851,Porto Alegre,Porto Alegre 1,3.0,836.48,Campeões
+CUST-1141,Elena Costa,Belo Horizonte,MG,31017-900,-19.889799,-43.964109,Belo Horizonte,Belo Horizonte 1,0.97,659.28,Potenciais
+CUST-1142,Hugo Ferreira,Goiânia,GO,74040-010,-16.684625,-49.263747,Goiânia,Goiânia 1,0.37,1218.51,Campeões
+CUST-1143,Elena Souza,Curitiba,PR,80010-130,-25.428611,-49.269804,Curitiba,Curitiba 2,3.6,92.53,Hibernando
+CUST-1144,Diego Ferreira,Porto Alegre,RS,90110-250,-30.064833,-51.233596,Porto Alegre,Porto Alegre 2,3.15,390.73,Hibernando
+CUST-1145,Carla Costa,Rio de Janeiro,RJ,20940-040,-22.907382,-43.223421,Rio de Janeiro,Rio de Janeiro 1,4.47,664.98,Hibernando
+CUST-1146,Carla Pereira,Belo Horizonte,MG,30130-170,-19.940248,-43.933607,Belo Horizonte,Belo Horizonte 2,0.71,387.04,Hibernando
+CUST-1147,Diego Silva,Rio de Janeiro,RJ,22461-320,-22.97111,-43.245287,Rio de Janeiro,Rio de Janeiro 2,2.22,1173.28,Campeões
+CUST-1148,Fabio Pereira,São Paulo,SP,05161-000,-23.453964,-46.76534,São Paulo,São Paulo 1,12.0,296.69,Potenciais
+CUST-1149,Fabio Santos,Rio de Janeiro,RJ,22070-011,-22.987889,-43.185725,Rio de Janeiro,Rio de Janeiro 2,8.02,738.44,Campeões
+CUST-1150,Hugo Santos,São Paulo,SP,02055-000,-23.516592,-46.625172,São Paulo,São Paulo 1,3.96,543.29,Hibernando
+CUST-1151,Hugo Costa,Florianópolis,SC,88048-100,-27.651902,-48.486405,Florianópolis,Florianópolis 2,2.84,190.16,Hibernando
+CUST-1152,Bruno Costa,Curitiba,PR,82810-080,-25.45421,-49.234928,Curitiba,Curitiba 2,5.08,380.76,Hibernando
+CUST-1153,Carla Oliveira,Florianópolis,SC,88020-200,-27.595277,-48.539627,Florianópolis,Florianópolis 1,11.25,338.43,Potenciais
+CUST-1154,Hugo Oliveira,Belo Horizonte,MG,30140-010,-19.938604,-43.937038,Belo Horizonte,Belo Horizonte 2,0.64,1176.25,Campeões
+CUST-1155,Elena Pereira,São Paulo,SP,01426-001,-23.564246,-46.670744,São Paulo,São Paulo 2,4.73,794.0,Campeões
+CUST-1156,João Silva,Porto Alegre,RS,90010-030,-30.027864,-51.228957,Porto Alegre,Porto Alegre 2,1.02,709.4,Potenciais
+CUST-1157,Carla Pereira,São Paulo,SP,01232-010,-23.539576,-46.668787,São Paulo,São Paulo 1,3.77,1297.22,Campeões
+CUST-1158,Iara Silva,Goiânia,GO,74080-040,-16.688556,-49.265066,Goiânia,Goiânia 1,0.68,166.32,Potenciais
+CUST-1159,Carla Ferreira,Belo Horizonte,MG,30560-220,-19.903624,-43.942494,Belo Horizonte,Belo Horizonte 1,1.87,988.46,Campeões
+CUST-1160,Hugo Santos,São Paulo,SP,02377-000,-23.391197,-46.640174,São Paulo,São Paulo 1,12.98,188.39,Potenciais
+CUST-1161,Diego Costa,São Paulo,SP,01120-080,-23.54151,-46.639508,São Paulo,São Paulo 2,3.89,561.73,Campeões
+CUST-1162,Ana Pereira,Porto Alegre,RS,90010-152,-30.030837,-51.229841,Porto Alegre,Porto Alegre 2,0.68,1035.38,Campeões
+CUST-1163,Bruno Santos,Porto Alegre,RS,90010-152,-30.030267,-51.23061,Porto Alegre,Porto Alegre 2,0.72,293.04,Sem persona
+CUST-1164,Diego Pereira,Florianópolis,SC,88066-000,-27.714626,-48.495371,Florianópolis,Florianópolis 2,5.43,623.8,Campeões
+CUST-1165,Diego Souza,Belo Horizonte,MG,31270-010,-19.866358,-43.960624,Belo Horizonte,Belo Horizonte 1,2.87,359.73,Potenciais
+CUST-1166,Diego Souza,Belo Horizonte,MG,30140-010,-19.935772,-43.939293,Belo Horizonte,Belo Horizonte 2,0.92,866.0,Hibernando
+CUST-1167,João Rodrigues,Rio de Janeiro,RJ,20031-050,-22.909058,-43.175323,Rio de Janeiro,Rio de Janeiro 1,1.52,789.14,Potenciais
+CUST-1168,João Pereira,Curitiba,PR,82200-010,-25.398032,-49.32851,Curitiba,Curitiba 1,4.37,395.04,Hibernando
+CUST-1169,Diego Rodrigues,Rio de Janeiro,RJ,22290-160,-22.951921,-43.166369,Rio de Janeiro,Rio de Janeiro 1,3.8,615.56,Hibernando
+CUST-1170,Ana Souza,Porto Alegre,RS,90630-010,-30.008905,-51.168197,Porto Alegre,Porto Alegre 1,3.96,818.81,Hibernando
+CUST-1171,Hugo Silva,Florianópolis,SC,88020-040,-27.594515,-48.550062,Florianópolis,Florianópolis 2,9.04,470.49,Potenciais
+CUST-1172,Elena Santos,Salvador,BA,40140-130,-13.009881,-38.532984,Salvador,Salvador 2,2.3,478.47,Campeões
+CUST-1173,Fabio Ferreira,São Paulo,SP,01120-010,-23.532484,-46.632688,São Paulo,São Paulo 1,4.2,534.05,Hibernando
+CUST-1174,Elena Silva,Curitiba,PR,80020-310,-25.429244,-49.270144,Curitiba,Curitiba 2,3.52,1000.06,Campeões
+CUST-1175,Iara Santos,Rio de Janeiro,RJ,22610-010,-22.999668,-43.262142,Rio de Janeiro,Rio de Janeiro 2,2.02,419.97,Hibernando
+CUST-1176,Ana Rodrigues,Porto Alegre,RS,90619-900,-30.049972,-51.178571,Porto Alegre,Porto Alegre 1,2.36,368.41,Potenciais
+CUST-1177,Hugo Silva,São Paulo,SP,04094-050,-23.58634,-46.656059,São Paulo,São Paulo 2,3.4,780.62,Campeões
+CUST-1178,Fabio Santos,São Paulo,SP,04301-012,-23.653678,-46.624168,São Paulo,São Paulo 2,8.86,101.24,Potenciais
+CUST-1179,Diego Silva,Goiânia,GO,74000-010,-16.680321,-49.260232,Goiânia,Goiânia 1,0.46,513.53,Potenciais
+CUST-1180,Ana Ferreira,Belo Horizonte,MG,30130-110,-19.931886,-43.941058,Belo Horizonte,Belo Horizonte 2,1.37,1280.95,Campeões
+CUST-1181,Hugo Oliveira,Florianópolis,SC,88053-700,-27.422503,-48.49359,Florianópolis,Florianópolis 1,12.01,1094.67,Campeões
+CUST-1182,Hugo Oliveira,Porto Alegre,RS,90035-170,-30.023465,-51.200214,Porto Alegre,Porto Alegre 1,1.35,87.58,Potenciais
+CUST-1183,Ana Santos,São Paulo,SP,04301-012,-23.638897,-46.62365,São Paulo,São Paulo 2,7.22,351.09,Potenciais
+CUST-1184,Hugo Pereira,Rio de Janeiro,RJ,20940-040,-22.907531,-43.222056,Rio de Janeiro,Rio de Janeiro 1,4.33,69.64,Potenciais
+CUST-1185,Carla Costa,Curitiba,PR,82510-500,-25.386449,-49.226754,Curitiba,Curitiba 1,5.94,502.34,Potenciais
+CUST-1186,Bruno Ferreira,Belo Horizonte,MG,30560-220,-19.904398,-43.942826,Belo Horizonte,Belo Horizonte 1,1.91,648.06,Campeões
+CUST-1187,Hugo Ferreira,Salvador,BA,40140-100,-13.00938,-38.533084,Salvador,Salvador 2,2.26,792.23,Hibernando
+CUST-1188,Elena Oliveira,Belo Horizonte,MG,30140-100,-19.938115,-43.934604,Belo Horizonte,Belo Horizonte 2,0.81,82.56,Potenciais
+CUST-1189,Hugo Costa,Florianópolis,SC,88066-000,-27.714823,-48.493394,Florianópolis,Florianópolis 2,5.51,816.61,Campeões
+CUST-1190,Gisele Rodrigues,Salvador,BA,40026-280,-12.972104,-38.50823,Salvador,Salvador 1,3.8,572.96,Hibernando
+CUST-1191,Elena Oliveira,Curitiba,PR,81530-000,-25.486175,-49.249868,Curitiba,Curitiba 2,4.76,130.49,Potenciais
+CUST-1192,Bruno Santos,Salvador,BA,40020-010,-12.980001,-38.518812,Salvador,Salvador 2,1.49,337.25,Potenciais
+CUST-1193,Bruno Oliveira,Florianópolis,SC,88062-300,-27.590903,-48.430235,Florianópolis,Florianópolis 1,7.74,144.32,Potenciais
+CUST-1194,Fabio Rodrigues,Belo Horizonte,MG,31270-010,-19.867686,-43.961996,Belo Horizonte,Belo Horizonte 1,2.76,105.25,Potenciais
+CUST-1195,Diego Santos,Porto Alegre,RS,91791-440,-30.056484,-51.164029,Porto Alegre,Porto Alegre 1,3.89,387.52,Potenciais
+CUST-1196,Hugo Oliveira,Belo Horizonte,MG,31010-390,-19.923915,-43.919659,Belo Horizonte,Belo Horizonte 2,3.03,630.32,Potenciais
+CUST-1197,Ana Costa,Salvador,BA,40020-050,-12.970117,-38.507418,Salvador,Salvador 1,3.67,298.1,Hibernando
+CUST-1198,Iara Costa,Rio de Janeiro,RJ,22620-010,-23.004954,-43.366498,Rio de Janeiro,Rio de Janeiro 2,10.83,837.77,Campeões
+CUST-1199,Bruno Ferreira,Florianópolis,SC,88064-001,-27.767318,-48.54986,Florianópolis,Florianópolis 2,11.81,181.49,Hibernando
+CUST-1200,João Souza,São Paulo,SP,01232-010,-23.539285,-46.667595,São Paulo,São Paulo 1,3.72,1115.79,Campeões
+CUST-1201,Fabio Santos,Belo Horizonte,MG,30260-050,-19.941626,-43.928158,Belo Horizonte,Belo Horizonte 2,1.18,341.25,Hibernando
+CUST-1202,Iara Ferreira,Florianópolis,SC,88056-500,-27.421712,-48.383321,Florianópolis,Florianópolis 1,13.63,774.75,Campeões
+CUST-1203,Iara Pereira,Porto Alegre,RS,90035-140,-30.037518,-51.217375,Porto Alegre,Porto Alegre 1,2.07,594.2,Potenciais
+CUST-1204,Bruno Souza,Curitiba,PR,82820-020,-25.528847,-49.312828,Curitiba,Curitiba 2,8.37,615.14,Hibernando
+CUST-1205,Carla Santos,Goiânia,GO,74535-240,-16.696731,-49.27998,Goiânia,Goiânia 2,1.49,325.72,Potenciais
+CUST-1206,Diego Silva,Rio de Janeiro,RJ,20091-020,-22.901155,-43.177249,Rio de Janeiro,Rio de Janeiro 1,2.28,99.65,Hibernando
+CUST-1207,Gisele Ferreira,São Paulo,SP,02377-000,-23.389433,-46.641229,São Paulo,São Paulo 1,13.16,406.57,Hibernando
+CUST-1208,João Souza,Belo Horizonte,MG,30140-100,-19.939072,-43.931421,Belo Horizonte,Belo Horizonte 2,0.98,741.83,Potenciais
+CUST-1209,Ana Costa,Rio de Janeiro,RJ,22631-050,-22.99237,-43.275759,Rio de Janeiro,Rio de Janeiro 2,1.72,628.9,Potenciais
+CUST-1210,Elena Silva,Florianópolis,SC,88020-040,-27.595171,-48.550724,Florianópolis,Florianópolis 2,9.0,589.52,Potenciais
+CUST-1211,Hugo Santos,Florianópolis,SC,88020-280,-27.595961,-48.550154,Florianópolis,Florianópolis 2,8.9,224.74,Potenciais
+CUST-1212,Carla Costa,Curitiba,PR,80060-000,-25.422461,-49.271793,Curitiba,Curitiba 2,4.16,306.82,Potenciais
+CUST-1213,Ana Pereira,Porto Alegre,RS,90010-280,-30.028513,-51.226118,Porto Alegre,Porto Alegre 1,2.98,555.69,Potenciais
+CUST-1214,Hugo Oliveira,Florianópolis,SC,88062-300,-27.599598,-48.458927,Florianópolis,Florianópolis 1,8.24,1020.05,Campeões
+CUST-1215,Fabio Rodrigues,Salvador,BA,40415-105,-12.923826,-38.517785,Salvador,Salvador 1,6.63,44.61,Hibernando
+CUST-1216,João Silva,Goiânia,GO,74605-220,-16.693821,-49.261014,Goiânia,Goiânia 2,2.03,458.6,Sem persona
+CUST-1217,Gisele Silva,Salvador,BA,40060-020,-12.990176,-38.525783,Salvador,Salvador 2,0.7,891.42,Campeões
+CUST-1218,Elena Ferreira,Belo Horizonte,MG,30130-140,-19.939315,-43.935805,Belo Horizonte,Belo Horizonte 2,0.63,980.79,Campeões
+CUST-1219,Gisele Pereira,Porto Alegre,RS,90035-000,-30.023072,-51.219873,Porto Alegre,Porto Alegre 1,2.65,23.12,Hibernando
+CUST-1220,Hugo Oliveira,Florianópolis,SC,88062-400,-27.645506,-48.453078,Florianópolis,Florianópolis 2,6.06,193.38,Hibernando
+CUST-1221,Hugo Santos,Goiânia,GO,74000-050,-16.684892,-49.264964,Goiânia,Goiânia 1,0.51,259.83,Potenciais
+CUST-1222,Ana Souza,Goiânia,GO,74815-330,-16.724203,-49.265915,Goiânia,Goiânia 2,1.92,266.17,Potenciais
+CUST-1223,João Souza,Porto Alegre,RS,90690-000,-30.059203,-51.172255,Porto Alegre,Porto Alegre 1,3.53,7.77,Sem persona
+CUST-1224,Gisele Pereira,Belo Horizonte,MG,30260-050,-19.940977,-43.927445,Belo Horizonte,Belo Horizonte 2,1.27,543.68,Sem persona
+CUST-1225,Gisele Costa,Curitiba,PR,81900-000,-25.482484,-49.381133,Curitiba,Curitiba 2,10.01,1152.4,Campeões
+CUST-1226,Iara Rodrigues,São Paulo,SP,01310-100,-23.559357,-46.65438,São Paulo,São Paulo 2,3.36,553.38,Potenciais
+CUST-1227,Gisele Souza,Florianópolis,SC,88020-410,-27.582331,-48.540805,Florianópolis,Florianópolis 1,10.4,1337.44,Campeões
+CUST-1228,Hugo Costa,Goiânia,GO,74040-010,-16.686363,-49.265405,Goiânia,Goiânia 1,0.59,598.21,Hibernando
+CUST-1229,Ana Pereira,Goiânia,GO,74275-000,-16.727884,-49.278291,Goiânia,Goiânia 2,2.27,433.95,Hibernando
+CUST-1230,Diego Souza,Belo Horizonte,MG,30140-010,-19.939024,-43.937002,Belo Horizonte,Belo Horizonte 2,0.6,892.42,Campeões
+CUST-1231,Fabio Ferreira,Porto Alegre,RS,90430-000,-30.022336,-51.198489,Porto Alegre,Porto Alegre 1,1.44,29.44,Potenciais
+CUST-1232,Bruno Silva,Curitiba,PR,82200-610,-25.394152,-49.294353,Curitiba,Curitiba 1,0.91,2047.56,Sem persona
+CUST-1233,Fabio Pereira,Rio de Janeiro,RJ,20940-040,-22.903733,-43.225445,Rio de Janeiro,Rio de Janeiro 1,4.81,371.34,Potenciais
+CUST-1234,Iara Santos,Florianópolis,SC,88063-000,-27.688402,-48.47764,Florianópolis,Florianópolis 2,3.91,69.3,Sem persona
+CUST-1235,Fabio Ferreira,Rio de Janeiro,RJ,22460-030,-22.96521,-43.223604,Rio de Janeiro,Rio de Janeiro 2,4.5,1680.67,Sem persona
+CUST-1236,Ana Pereira,Porto Alegre,RS,90010-170,-30.036223,-51.239503,Porto Alegre,Porto Alegre 2,0.68,646.06,Hibernando
+CUST-1237,Ana Rodrigues,Florianópolis,SC,88048-100,-27.65216,-48.484895,Florianópolis,Florianópolis 2,2.95,221.72,Potenciais
+CUST-1238,Iara Silva,São Paulo,SP,05002-000,-23.52713,-46.700811,São Paulo,São Paulo 1,4.56,763.3,Campeões
+CUST-1239,Hugo Oliveira,São Paulo,SP,01120-000,-23.533232,-46.633489,São Paulo,São Paulo 1,4.21,54.61,Hibernando
+CUST-1240,Bruno Souza,Florianópolis,SC,88066-000,-27.782568,-48.511004,Florianópolis,Florianópolis 2,12.81,373.79,Hibernando
+CUST-1241,Bruno Rodrigues,Florianópolis,SC,88066-000,-27.713618,-48.494919,Florianópolis,Florianópolis 2,5.34,40.68,Hibernando
+CUST-1242,João Santos,Florianópolis,SC,88053-390,-27.492947,-48.369691,Florianópolis,Florianópolis 1,9.33,1248.24,Campeões
+CUST-1243,Ana Santos,Belo Horizonte,MG,30110-030,-19.918729,-43.938126,Belo Horizonte,Belo Horizonte 1,3.49,594.72,Campeões
+CUST-1244,João Oliveira,Florianópolis,SC,88020-040,-27.594901,-48.549393,Florianópolis,Florianópolis 2,8.97,647.51,Campeões
+CUST-1245,Ana Costa,São Paulo,SP,04263-000,-23.587976,-46.61303,São Paulo,São Paulo 2,2.01,786.56,Campeões
+CUST-1246,Iara Pereira,Curitiba,PR,80060-090,-25.416826,-49.268489,Curitiba,Curitiba 1,3.07,14.5,Potenciais
+CUST-1247,Fabio Souza,São Paulo,SP,04094-050,-23.587073,-46.657819,São Paulo,São Paulo 2,3.59,718.36,Hibernando
+CUST-1248,Carla Ferreira,Florianópolis,SC,88050-000,-27.529247,-48.543145,Florianópolis,Florianópolis 1,8.5,462.81,Potenciais
+CUST-1249,Gisele Ferreira,Florianópolis,SC,88020-200,-27.596485,-48.538513,Florianópolis,Florianópolis 2,8.39,760.22,Potenciais
+CUST-1250,Gisele Santos,São Paulo,SP,04301-012,-23.637885,-46.624581,São Paulo,São Paulo 2,7.1,571.29,Hibernando
+CUST-1251,Ana Rodrigues,Goiânia,GO,74673-020,-16.708262,-49.295315,Goiânia,Goiânia 2,2.41,707.67,Potenciais
+CUST-1252,Fabio Oliveira,Rio de Janeiro,RJ,22221-040,-22.923594,-43.175932,Rio de Janeiro,Rio de Janeiro 1,0.72,1368.59,Campeões
+CUST-1253,Elena Pereira,Rio de Janeiro,RJ,23020-050,-23.036087,-43.499596,Rio de Janeiro,Rio de Janeiro 2,24.9,1010.28,Campeões
+CUST-1254,Diego Oliveira,Rio de Janeiro,RJ,22241-020,-22.95093,-43.209779,Rio de Janeiro,Rio de Janeiro 2,6.5,726.0,Potenciais
+CUST-1255,Hugo Oliveira,Florianópolis,SC,88062-400,-27.645228,-48.451278,Florianópolis,Florianópolis 2,6.23,737.62,Campeões
+CUST-1256,Diego Oliveira,Belo Horizonte,MG,30380-070,-19.948958,-43.940239,Belo Horizonte,Belo Horizonte 2,0.56,32.91,Potenciais
+CUST-1257,Ana Costa,Rio de Janeiro,RJ,20241-070,-22.910013,-43.179745,Rio de Janeiro,Rio de Janeiro 1,1.26,8.21,Sem persona
+CUST-1258,Bruno Costa,São Paulo,SP,01120-010,-23.536573,-46.633386,São Paulo,São Paulo 2,4.24,28.34,Sem persona
+CUST-1259,Gisele Ferreira,Goiânia,GO,74000-040,-16.68343,-49.258744,Goiânia,Goiânia 1,0.2,422.29,Campeões
+CUST-1260,Bruno Ferreira,São Paulo,SP,05459-000,-23.541694,-46.725983,São Paulo,São Paulo 1,7.6,486.74,Potenciais
+CUST-1261,Hugo Souza,Curitiba,PR,82510-500,-25.387758,-49.226813,Curitiba,Curitiba 1,5.91,574.47,Potenciais
+CUST-1262,Fabio Oliveira,Curitiba,PR,80020-080,-25.426178,-49.26948,Curitiba,Curitiba 2,3.86,424.19,Potenciais
+CUST-1263,Fabio Ferreira,Goiânia,GO,74605-010,-16.693846,-49.268356,Goiânia,Goiânia 2,1.66,555.15,Hibernando
+CUST-1264,Bruno Ferreira,Porto Alegre,RS,90020-120,-30.033269,-51.22724,Porto Alegre,Porto Alegre 2,0.62,351.89,Potenciais
+CUST-1265,Iara Silva,Porto Alegre,RS,90010-152,-30.029518,-51.22821,Porto Alegre,Porto Alegre 2,0.88,219.52,Potenciais
+CUST-1266,Bruno Souza,Curitiba,PR,81900-000,-25.483903,-49.380398,Curitiba,Curitiba 2,9.98,667.36,Potenciais
+CUST-1267,João Oliveira,Porto Alegre,RS,90110-010,-30.042807,-51.239011,Porto Alegre,Porto Alegre 2,0.94,574.97,Sem persona
+CUST-1268,Gisele Silva,Porto Alegre,RS,90010-152,-30.031629,-51.22927,Porto Alegre,Porto Alegre 2,0.62,69.43,Potenciais
+CUST-1269,Iara Souza,Belo Horizonte,MG,30130-140,-19.935361,-43.935876,Belo Horizonte,Belo Horizonte 2,1.02,1015.2,Campeões
+CUST-1270,Ana Rodrigues,Porto Alegre,RS,91900-000,-30.063003,-51.15079,Porto Alegre,Porto Alegre 1,5.35,1040.83,Campeões
+CUST-1271,Fabio Rodrigues,São Paulo,SP,05435-000,-23.558312,-46.693355,São Paulo,São Paulo 1,6.6,392.38,Hibernando
+CUST-1272,Hugo Oliveira,Curitiba,PR,80410-000,-25.416256,-49.265985,Curitiba,Curitiba 1,3.16,1203.2,Campeões
+CUST-1273,Iara Costa,Curitiba,PR,82510-500,-25.388203,-49.226561,Curitiba,Curitiba 1,5.93,384.45,Potenciais
+CUST-1274,Diego Silva,Rio de Janeiro,RJ,22620-010,-23.004591,-43.364987,Rio de Janeiro,Rio de Janeiro 2,10.67,749.27,Campeões
+CUST-1275,Ana Silva,Rio de Janeiro,RJ,20051-000,-22.908297,-43.174954,Rio de Janeiro,Rio de Janeiro 1,1.61,54.06,Hibernando
+CUST-1276,Fabio Ferreira,Rio de Janeiro,RJ,22290-160,-22.952061,-43.166598,Rio de Janeiro,Rio de Janeiro 1,3.81,407.0,Potenciais
+CUST-1277,Bruno Ferreira,Belo Horizonte,MG,30140-100,-19.939117,-43.930983,Belo Horizonte,Belo Horizonte 2,1.01,93.1,Potenciais
+CUST-1278,Carla Oliveira,Salvador,BA,41940-000,-13.006323,-38.501929,Salvador,Salvador 2,2.45,297.12,Hibernando
+CUST-1279,Iara Santos,Porto Alegre,RS,90010-050,-30.026927,-51.227741,Porto Alegre,Porto Alegre 2,1.16,44.87,Potenciais
+CUST-1280,Diego Costa,Curitiba,PR,82200-610,-25.394863,-49.296311,Curitiba,Curitiba 1,1.11,764.66,Campeões
+CUST-1281,Fabio Santos,Curitiba,PR,81900-000,-25.483415,-49.381545,Curitiba,Curitiba 2,10.07,583.66,Potenciais
+CUST-1282,João Costa,Florianópolis,SC,88040-900,-27.601534,-48.518935,Florianópolis,Florianópolis 2,7.38,191.72,Potenciais
+CUST-1283,Iara Pereira,Curitiba,PR,80410-120,-25.415413,-49.261294,Curitiba,Curitiba 1,3.41,521.14,Campeões
+CUST-1284,Hugo Pereira,Rio de Janeiro,RJ,20091-020,-22.902565,-43.175182,Rio de Janeiro,Rio de Janeiro 1,2.19,689.7,Campeões
+CUST-1285,Fabio Santos,São Paulo,SP,01308-090,-23.572378,-46.635741,São Paulo,São Paulo 2,1.05,1346.51,Campeões
+CUST-1286,Carla Souza,Salvador,BA,40015-000,-12.976557,-38.517262,Salvador,Salvador 2,1.9,512.32,Potenciais
+CUST-1287,Ana Ferreira,Rio de Janeiro,RJ,22471-000,-22.974708,-43.209278,Rio de Janeiro,Rio de Janeiro 2,5.63,628.87,Potenciais
+CUST-1288,Hugo Souza,Curitiba,PR,80020-030,-25.427085,-49.269875,Curitiba,Curitiba 2,3.75,281.69,Hibernando
+CUST-1289,Hugo Santos,Rio de Janeiro,RJ,20241-085,-22.911715,-43.179373,Rio de Janeiro,Rio de Janeiro 1,1.09,1062.43,Campeões
+CUST-1290,Elena Santos,Curitiba,PR,82620-000,-25.388078,-49.261174,Curitiba,Curitiba 1,2.5,61.71,Hibernando
+CUST-1291,Fabio Ferreira,Florianópolis,SC,88062-300,-27.598578,-48.462229,Florianópolis,Florianópolis 1,8.14,308.41,Potenciais
+CUST-1292,Carla Pereira,Rio de Janeiro,RJ,22221-040,-22.927009,-43.17489,Rio de Janeiro,Rio de Janeiro 1,1.02,5.48,Hibernando
+CUST-1293,Hugo Souza,Porto Alegre,RS,90430-000,-30.0226,-51.199553,Porto Alegre,Porto Alegre 1,1.43,267.1,Potenciais
+CUST-1294,Bruno Ferreira,Porto Alegre,RS,90630-010,-30.008338,-51.166477,Porto Alegre,Porto Alegre 1,4.12,264.47,Potenciais
+CUST-1295,Hugo Ferreira,São Paulo,SP,02377-000,-23.470589,-46.624356,São Paulo,São Paulo 1,5.54,1163.97,Campeões
+CUST-1296,Iara Silva,Salvador,BA,41635-185,-12.944276,-38.378558,Salvador,Salvador 1,10.59,383.99,Potenciais
+CUST-1297,Ana Rodrigues,Salvador,BA,41810-500,-13.02817,-38.473635,Salvador,Salvador 1,6.98,68.93,Sem persona
+CUST-1298,João Oliveira,Curitiba,PR,82200-010,-25.396573,-49.327952,Curitiba,Curitiba 1,4.3,891.86,Campeões
+CUST-1299,Iara Silva,São Paulo,SP,01153-000,-23.530104,-46.663108,São Paulo,São Paulo 1,2.66,4.92,Hibernando
+CUST-1300,Iara Rodrigues,Florianópolis,SC,88050-000,-27.527315,-48.54387,Florianópolis,Florianópolis 1,8.57,106.47,Potenciais
+CUST-1301,Elena Souza,Goiânia,GO,74130-010,-16.701753,-49.270545,Goiânia,Goiânia 2,0.75,794.1,Campeões
+CUST-1302,Fabio Souza,São Paulo,SP,01282-000,-23.517734,-46.670076,São Paulo,São Paulo 1,1.51,319.45,Potenciais
+CUST-1303,Elena Souza,Porto Alegre,RS,90035-000,-30.022986,-51.21985,Porto Alegre,Porto Alegre 1,2.66,659.0,Campeões
+CUST-1304,Elena Pereira,Curitiba,PR,82300-060,-25.373122,-49.314584,Curitiba,Curitiba 1,3.73,305.92,Potenciais
+CUST-1305,João Souza,Porto Alegre,RS,90110-010,-30.042245,-51.237828,Porto Alegre,Porto Alegre 2,0.82,179.98,Potenciais
+CUST-1306,Bruno Silva,Salvador,BA,40140-000,-13.006883,-38.5303,Salvador,Salvador 2,1.86,1111.78,Campeões
+CUST-1307,Bruno Ferreira,Porto Alegre,RS,90035-170,-30.022482,-51.200552,Porto Alegre,Porto Alegre 1,1.47,556.59,Potenciais
+CUST-1308,Diego Rodrigues,Salvador,BA,41600-005,-12.925397,-38.383549,Salvador,Salvador 1,10.75,476.88,Potenciais
+CUST-1309,Hugo Pereira,Rio de Janeiro,RJ,22461-000,-22.95923,-43.212748,Rio de Janeiro,Rio de Janeiro 2,5.79,735.73,Potenciais
+CUST-1310,Ana Ferreira,São Paulo,SP,01016-040,-23.546969,-46.634778,São Paulo,São Paulo 2,3.15,1719.69,Sem persona
+CUST-1311,João Rodrigues,Goiânia,GO,74000-010,-16.681444,-49.259117,Goiânia,Goiânia 1,0.36,172.07,Hibernando
+CUST-1312,Iara Costa,Goiânia,GO,74000-010,-16.681799,-49.257802,Goiânia,Goiânia 1,0.4,1306.85,Campeões
+CUST-1313,Elena Rodrigues,Rio de Janeiro,RJ,20081-240,-22.895958,-43.175893,Rio de Janeiro,Rio de Janeiro 1,2.87,512.04,Potenciais
+CUST-1314,Fabio Ferreira,Florianópolis,SC,88066-000,-27.713719,-48.493145,Florianópolis,Florianópolis 2,5.4,436.3,Potenciais
+CUST-1315,Iara Pereira,Florianópolis,SC,88058-001,-27.432982,-48.393926,Florianópolis,Florianópolis 1,12.02,623.43,Hibernando
+CUST-1316,Fabio Costa,São Paulo,SP,05459-000,-23.543253,-46.726723,São Paulo,São Paulo 1,7.75,655.81,Potenciais
+CUST-1317,Gisele Oliveira,Salvador,BA,40026-160,-12.971724,-38.511198,Salvador,Salvador 1,4.11,560.25,Potenciais
+CUST-1318,Iara Pereira,Florianópolis,SC,88062-400,-27.608876,-48.442146,Florianópolis,Florianópolis 1,9.39,699.08,Campeões
+CUST-1319,Carla Souza,São Paulo,SP,01001-000,-23.550428,-46.633445,São Paulo,São Paulo 2,2.75,736.48,Potenciais
+CUST-1320,Carla Souza,Porto Alegre,RS,90010-030,-30.025205,-51.229921,Porto Alegre,Porto Alegre 2,1.28,880.24,Campeões
+CUST-1321,João Santos,Goiânia,GO,74275-000,-16.727802,-49.28172,Goiânia,Goiânia 2,2.38,794.86,Campeões
+CUST-1322,Bruno Costa,Curitiba,PR,81530-000,-25.484576,-49.251778,Curitiba,Curitiba 2,4.5,769.09,Hibernando
+CUST-1323,Elena Santos,Salvador,BA,40026-280,-12.97128,-38.506602,Salvador,Salvador 1,3.61,1233.7,Campeões
+CUST-1324,Gisele Costa,Belo Horizonte,MG,30315-970,-19.97182,-43.928535,Belo Horizonte,Belo Horizonte 2,3.28,95.08,Potenciais
+CUST-1325,Gisele Rodrigues,Belo Horizonte,MG,30560-220,-19.905132,-43.941299,Belo Horizonte,Belo Horizonte 1,2.08,714.43,Potenciais
+CUST-1326,Carla Ferreira,Porto Alegre,RS,90420-160,-30.048192,-51.199862,Porto Alegre,Porto Alegre 1,1.5,203.13,Potenciais
+CUST-1327,Diego Rodrigues,Salvador,BA,40015-080,-12.973014,-38.513394,Salvador,Salvador 2,2.38,1246.89,Campeões
+CUST-1328,Carla Rodrigues,Rio de Janeiro,RJ,20031-010,-22.910719,-43.177126,Rio de Janeiro,Rio de Janeiro 1,1.27,1045.38,Campeões
+CUST-1329,Ana Pereira,Salvador,BA,40026-280,-12.969515,-38.508211,Salvador,Salvador 1,3.75,18.68,Potenciais
+CUST-1330,João Ferreira,Rio de Janeiro,RJ,22460-030,-22.966766,-43.222541,Rio de Janeiro,Rio de Janeiro 2,4.53,1263.67,Campeões
+CUST-1331,João Rodrigues,São Paulo,SP,01426-001,-23.562533,-46.669166,São Paulo,São Paulo 2,4.62,718.7,Campeões
+CUST-1332,Hugo Pereira,Porto Alegre,RS,90035-000,-30.022282,-51.219866,Porto Alegre,Porto Alegre 1,2.7,12.89,Hibernando
+CUST-1333,Iara Santos,Rio de Janeiro,RJ,20091-020,-22.902442,-43.177587,Rio de Janeiro,Rio de Janeiro 1,2.13,63.5,Potenciais
+CUST-1334,Hugo Rodrigues,Curitiba,PR,81530-000,-25.48404,-49.251218,Curitiba,Curitiba 2,4.5,772.58,Hibernando
+CUST-1335,Bruno Rodrigues,Rio de Janeiro,RJ,22210-030,-22.925367,-43.171964,Rio de Janeiro,Rio de Janeiro 1,1.17,449.14,Hibernando
+CUST-1336,Carla Souza,São Paulo,SP,02055-000,-23.517205,-46.623499,São Paulo,São Paulo 1,4.14,947.24,Campeões
+CUST-1337,Carla Souza,Florianópolis,SC,88066-000,-27.712281,-48.49465,Florianópolis,Florianópolis 2,5.2,119.77,Potenciais
+CUST-1338,Carla Souza,Porto Alegre,RS,90020-050,-30.028944,-51.227195,Porto Alegre,Porto Alegre 2,0.98,730.87,Hibernando
+CUST-1339,Iara Costa,Rio de Janeiro,RJ,22620-010,-23.003066,-43.364982,Rio de Janeiro,Rio de Janeiro 2,10.63,379.56,Potenciais
+CUST-1340,Carla Santos,Salvador,BA,40415-105,-12.926851,-38.517756,Salvador,Salvador 1,6.4,1429.17,Hibernando
+CUST-1341,Hugo Souza,Rio de Janeiro,RJ,20940-040,-22.908447,-43.22277,Rio de Janeiro,Rio de Janeiro 1,4.36,72.06,Sem persona
+CUST-1342,Gisele Pereira,Curitiba,PR,82015-000,-25.371018,-49.338835,Curitiba,Curitiba 1,5.94,47.24,Potenciais
+CUST-1343,Carla Silva,São Paulo,SP,01001-000,-23.550324,-46.634555,São Paulo,São Paulo 2,2.79,854.9,Campeões
+CUST-1344,Bruno Souza,Goiânia,GO,74000-050,-16.683746,-49.262247,Goiânia,Goiânia 1,0.23,1033.64,Sem persona
+CUST-1345,Fabio Rodrigues,Porto Alegre,RS,90010-120,-30.029062,-51.227332,Porto Alegre,Porto Alegre 2,0.96,221.79,Potenciais
+CUST-1346,Fabio Santos,Belo Horizonte,MG,30140-100,-19.9384,-43.936205,Belo Horizonte,Belo Horizonte 2,0.7,467.83,Potenciais
+CUST-1347,Bruno Ferreira,Rio de Janeiro,RJ,22210-030,-22.924845,-43.170556,Rio de Janeiro,Rio de Janeiro 1,1.29,908.67,Campeões
+CUST-1348,Diego Pereira,Goiânia,GO,74080-040,-16.689435,-49.263766,Goiânia,Goiânia 1,0.67,63.2,Hibernando
+CUST-1349,João Costa,Goiânia,GO,74250-010,-16.696553,-49.253475,Goiânia,Goiânia 2,2.43,538.74,Potenciais
+CUST-1350,Hugo Souza,Curitiba,PR,82510-500,-25.386866,-49.227126,Curitiba,Curitiba 1,5.89,1655.19,Sem persona
+CUST-1351,Carla Rodrigues,Curitiba,PR,81900-000,-25.483057,-49.380772,Curitiba,Curitiba 2,9.99,49.23,Hibernando
+CUST-1352,Ana Silva,São Paulo,SP,08295-005,-23.546623,-46.473418,São Paulo,São Paulo 2,15.81,468.31,Potenciais
+CUST-1353,Elena Rodrigues,Porto Alegre,RS,90820-000,-30.049549,-51.242759,Porto Alegre,Porto Alegre 2,1.76,152.02,Potenciais
+CUST-1354,Diego Silva,Florianópolis,SC,88040-900,-27.598933,-48.518779,Florianópolis,Florianópolis 1,10.19,220.92,Potenciais
+CUST-1355,Bruno Oliveira,Curitiba,PR,82200-610,-25.393916,-49.294504,Curitiba,Curitiba 1,0.93,956.86,Campeões
+CUST-1356,Gisele Santos,Curitiba,PR,80060-000,-25.421537,-49.270811,Curitiba,Curitiba 1,3.41,785.48,Campeões
+CUST-1357,Elena Souza,Porto Alegre,RS,90430-000,-30.024349,-51.197929,Porto Alegre,Porto Alegre 1,1.21,425.48,Hibernando
+CUST-1358,Bruno Pereira,Porto Alegre,RS,90110-010,-30.044773,-51.239674,Porto Alegre,Porto Alegre 2,1.15,1406.22,Campeões
+CUST-1359,Carla Rodrigues,Florianópolis,SC,88058-001,-27.51913,-48.389303,Florianópolis,Florianópolis 1,6.71,501.12,Hibernando
+CUST-1360,Carla Santos,Rio de Janeiro,RJ,22070-011,-22.971652,-43.182167,Rio de Janeiro,Rio de Janeiro 1,5.62,310.74,Potenciais
+CUST-1361,João Silva,Porto Alegre,RS,90010-030,-30.027546,-51.230978,Porto Alegre,Porto Alegre 2,1.01,1502.1,Campeões
+CUST-1362,Ana Costa,Florianópolis,SC,88063-000,-27.697457,-48.469916,Florianópolis,Florianópolis 2,5.13,368.37,Hibernando
+CUST-1363,Bruno Rodrigues,Curitiba,PR,80020-310,-25.429506,-49.270525,Curitiba,Curitiba 2,3.48,362.53,Hibernando
+CUST-1364,Diego Santos,Belo Horizonte,MG,31270-050,-19.875679,-43.952431,Belo Horizonte,Belo Horizonte 1,1.79,554.27,Potenciais
+CUST-1365,Bruno Souza,Rio de Janeiro,RJ,22460-030,-22.967554,-43.223631,Rio de Janeiro,Rio de Janeiro 2,4.4,81.84,Potenciais
+CUST-1366,João Silva,Salvador,BA,40015-080,-12.973305,-38.513861,Salvador,Salvador 2,2.33,185.71,Hibernando
+CUST-1367,Hugo Ferreira,São Paulo,SP,01120-010,-23.533957,-46.63197,São Paulo,São Paulo 1,4.37,201.09,Potenciais
+CUST-1368,Carla Ferreira,Salvador,BA,41820-020,-12.998489,-38.488056,Salvador,Salvador 1,3.99,1350.64,Campeões
+CUST-1369,Hugo Silva,Curitiba,PR,82200-010,-25.395696,-49.328567,Curitiba,Curitiba 1,4.35,18.41,Hibernando
+CUST-1370,Fabio Ferreira,Porto Alegre,RS,90035-140,-30.03746,-51.216294,Porto Alegre,Porto Alegre 1,1.96,406.67,Potenciais
+CUST-1371,Carla Ferreira,Florianópolis,SC,88020-200,-27.596238,-48.539274,Florianópolis,Florianópolis 2,8.44,705.19,Campeões
+CUST-1372,Fabio Pereira,Florianópolis,SC,88056-500,-27.42078,-48.382593,Florianópolis,Florianópolis 1,13.76,1060.95,Campeões
+CUST-1373,Fabio Costa,Salvador,BA,40155-005,-12.992128,-38.523406,Salvador,Salvador 2,0.37,517.0,Potenciais
+CUST-1374,Elena Silva,Florianópolis,SC,88053-390,-27.49397,-48.369234,Florianópolis,Florianópolis 1,9.33,382.82,Hibernando
+CUST-1375,Elena Santos,Belo Horizonte,MG,30110-030,-19.918033,-43.937457,Belo Horizonte,Belo Horizonte 1,3.46,599.38,Potenciais
+CUST-1376,Ana Souza,Salvador,BA,41640-010,-12.936809,-38.367854,Salvador,Salvador 1,11.92,51.22,Hibernando
+CUST-1377,Elena Santos,Curitiba,PR,82300-060,-25.375683,-49.312682,Curitiba,Curitiba 1,3.41,928.04,Campeões
+CUST-1378,Bruno Rodrigues,Rio de Janeiro,RJ,22290-160,-22.953321,-43.16571,Rio de Janeiro,Rio de Janeiro 1,3.97,1130.57,Campeões
+CUST-1379,Ana Silva,Curitiba,PR,81530-000,-25.483751,-49.250323,Curitiba,Curitiba 2,4.55,163.22,Potenciais
+CUST-1380,Ana Santos,Belo Horizonte,MG,30130-010,-19.927791,-43.933441,Belo Horizonte,Belo Horizonte 2,1.9,249.24,Potenciais
+CUST-1381,Gisele Santos,Salvador,BA,40026-280,-12.97003,-38.508223,Salvador,Salvador 1,3.76,72.48,Hibernando
+CUST-1382,Ana Souza,Curitiba,PR,82820-020,-25.528746,-49.311406,Curitiba,Curitiba 2,8.31,163.38,Potenciais
+CUST-1383,Ana Ferreira,Salvador,BA,40155-090,-13.00181,-38.522104,Salvador,Salvador 2,0.96,810.33,Campeões
+CUST-1384,Ana Pereira,Florianópolis,SC,88062-480,-27.57871,-48.445635,Florianópolis,Florianópolis 1,6.02,144.37,Hibernando
+CUST-1385,Diego Pereira,Curitiba,PR,80060-000,-25.41888,-49.27274,Curitiba,Curitiba 1,3.06,832.23,Campeões
+CUST-1386,Carla Ferreira,Porto Alegre,RS,90820-000,-30.047834,-51.242166,Porto Alegre,Porto Alegre 2,1.57,660.9,Hibernando
+CUST-1387,Fabio Rodrigues,Goiânia,GO,74040-010,-16.684922,-49.263648,Goiânia,Goiânia 1,0.37,33.52,Sem persona
+CUST-1388,Ana Ferreira,Salvador,BA,40140-130,-13.01133,-38.532678,Salvador,Salvador 2,2.41,560.2,Potenciais
+CUST-1389,Bruno Oliveira,São Paulo,SP,01120-080,-23.544243,-46.637823,São Paulo,São Paulo 2,3.54,900.49,Hibernando
+CUST-1390,Iara Santos,Curitiba,PR,82200-010,-25.397523,-49.327969,Curitiba,Curitiba 1,4.31,588.93,Potenciais
+CUST-1391,Hugo Santos,Goiânia,GO,74000-100,-16.683222,-49.258247,Goiânia,Goiânia 1,0.25,679.47,Campeões
+CUST-1392,Bruno Oliveira,São Paulo,SP,05002-000,-23.529147,-46.701467,São Paulo,São Paulo 1,4.74,236.48,Potenciais
+CUST-1393,Hugo Oliveira,Curitiba,PR,80060-000,-25.421141,-49.271648,Curitiba,Curitiba 1,3.34,699.3,Hibernando
+CUST-1394,Diego Pereira,Goiânia,GO,74605-050,-16.693046,-49.256988,Goiânia,Goiânia 1,1.01,609.65,Sem persona
+CUST-1395,Elena Oliveira,São Paulo,SP,02377-000,-23.470349,-46.625143,São Paulo,São Paulo 1,5.5,147.81,Potenciais
+CUST-1396,Iara Ferreira,Goiânia,GO,74000-050,-16.684516,-49.263546,Goiânia,Goiânia 1,0.35,44.33,Hibernando
+CUST-1397,Hugo Costa,Goiânia,GO,74840-000,-16.737657,-49.299543,Goiânia,Goiânia 2,4.35,155.99,Potenciais
+CUST-1398,Fabio Costa,Florianópolis,SC,88053-700,-27.422273,-48.495681,Florianópolis,Florianópolis 1,12.09,368.87,Campeões
+CUST-1399,Bruno Santos,Salvador,BA,40140-000,-13.008444,-38.528777,Salvador,Salvador 2,1.92,66.46,Hibernando
+CUST-1400,Carla Ferreira,Florianópolis,SC,88061-400,-27.569462,-48.428041,Florianópolis,Florianópolis 1,5.66,241.67,Potenciais
+CUST-1401,Ana Rodrigues,Porto Alegre,RS,90020-020,-30.030276,-51.228399,Porto Alegre,Porto Alegre 2,0.8,326.36,Potenciais
+CUST-1402,Gisele Souza,Rio de Janeiro,RJ,22461-000,-22.958174,-43.213764,Rio de Janeiro,Rio de Janeiro 2,5.75,824.56,Campeões
+CUST-1403,João Rodrigues,São Paulo,SP,01308-090,-23.571891,-46.633935,São Paulo,São Paulo 2,0.89,492.54,Potenciais
+CUST-1404,Diego Rodrigues,São Paulo,SP,02377-000,-23.471004,-46.624841,São Paulo,São Paulo 1,5.47,94.91,Hibernando
+CUST-1405,João Pereira,Rio de Janeiro,RJ,20031-010,-22.909852,-43.179324,Rio de Janeiro,Rio de Janeiro 1,1.29,579.21,Hibernando
+CUST-1406,Iara Rodrigues,Rio de Janeiro,RJ,22461-000,-22.956576,-43.214394,Rio de Janeiro,Rio de Janeiro 2,5.77,116.77,Potenciais
+CUST-1407,João Costa,Rio de Janeiro,RJ,22241-020,-22.95096,-43.209654,Rio de Janeiro,Rio de Janeiro 2,6.51,899.9,Campeões
+CUST-1408,Elena Silva,Salvador,BA,40025-010,-12.972504,-38.511958,Salvador,Salvador 2,2.49,802.76,Campeões
+CUST-1409,Fabio Rodrigues,Curitiba,PR,80020-060,-25.429809,-49.270246,Curitiba,Curitiba 2,3.46,490.98,Potenciais
+CUST-1410,Diego Santos,Porto Alegre,RS,90010-152,-30.032176,-51.228762,Porto Alegre,Porto Alegre 2,0.6,666.3,Hibernando
+CUST-1411,Elena Costa,Porto Alegre,RS,90010-280,-30.031585,-51.228107,Porto Alegre,Porto Alegre 2,0.69,580.38,Campeões
+CUST-1412,Diego Souza,Salvador,BA,40015-000,-12.974402,-38.516859,Salvador,Salvador 2,2.14,652.56,Campeões
+CUST-1413,Diego Pereira,Rio de Janeiro,RJ,20940-040,-22.905448,-43.223367,Rio de Janeiro,Rio de Janeiro 1,4.54,759.66,Campeões
+CUST-1414,Gisele Souza,Rio de Janeiro,RJ,22221-040,-22.923488,-43.175542,Rio de Janeiro,Rio de Janeiro 1,0.75,375.53,Hibernando
+CUST-1415,Carla Ferreira,Porto Alegre,RS,90010-152,-30.031154,-51.228278,Porto Alegre,Porto Alegre 2,0.72,118.9,Hibernando
+CUST-1416,Carla Costa,Porto Alegre,RS,90820-000,-30.04835,-51.242635,Porto Alegre,Porto Alegre 2,1.64,18.68,Hibernando
+CUST-1417,Elena Ferreira,Porto Alegre,RS,90010-120,-30.030149,-51.225523,Porto Alegre,Porto Alegre 1,2.89,316.03,Potenciais
+CUST-1418,Gisele Silva,São Paulo,SP,04301-012,-23.639298,-46.622383,São Paulo,São Paulo 2,7.26,1203.05,Campeões
+CUST-1419,Iara Souza,Curitiba,PR,82200-600,-25.390014,-49.29426,Curitiba,Curitiba 1,0.99,565.16,Potenciais
+CUST-1420,Fabio Ferreira,Rio de Janeiro,RJ,22620-010,-23.005051,-43.365784,Rio de Janeiro,Rio de Janeiro 2,10.77,81.92,Hibernando
+CUST-1421,Elena Silva,Florianópolis,SC,88064-001,-27.750158,-48.512746,Florianópolis,Florianópolis 2,9.21,32.76,Hibernando
+CUST-1422,Ana Costa,Belo Horizonte,MG,30150-150,-19.924532,-43.935329,Belo Horizonte,Belo Horizonte 1,4.2,925.75,Campeões
+CUST-1423,Carla Pereira,Belo Horizonte,MG,30535-610,-19.909463,-43.994182,Belo Horizonte,Belo Horizonte 1,4.55,43.95,Sem persona
+CUST-1424,Elena Pereira,Rio de Janeiro,RJ,22620-010,-23.002672,-43.364864,Rio de Janeiro,Rio de Janeiro 2,10.61,116.9,Potenciais
+CUST-1425,Elena Souza,Salvador,BA,41810-000,-13.014294,-38.476797,Salvador,Salvador 1,5.45,90.9,Hibernando
+CUST-1426,Bruno Oliveira,Porto Alegre,RS,90035-000,-30.024228,-51.219436,Porto Alegre,Porto Alegre 1,2.55,291.86,Potenciais
+CUST-1427,Iara Ferreira,Porto Alegre,RS,90010-170,-30.037212,-51.240712,Porto Alegre,Porto Alegre 2,0.8,207.92,Potenciais
+CUST-1428,Hugo Souza,Belo Horizonte,MG,30260-050,-19.940657,-43.929869,Belo Horizonte,Belo Horizonte 2,1.04,1004.31,Campeões
+CUST-1429,Gisele Souza,Porto Alegre,RS,90020-020,-30.029692,-51.229697,Porto Alegre,Porto Alegre 2,0.8,561.69,Potenciais
+CUST-1430,João Silva,Curitiba,PR,81900-000,-25.485164,-49.382602,Curitiba,Curitiba 2,10.23,1057.03,Campeões
+CUST-1431,Hugo Oliveira,Rio de Janeiro,RJ,22620-010,-23.004371,-43.36372,Rio de Janeiro,Rio de Janeiro 2,10.54,419.11,Hibernando
+CUST-1432,Ana Oliveira,Belo Horizonte,MG,31010-390,-19.922876,-43.918053,Belo Horizonte,Belo Horizonte 2,3.22,16.32,Sem persona
+CUST-1433,Diego Rodrigues,Goiânia,GO,74645-540,-16.708383,-49.292073,Goiânia,Goiânia 2,2.06,1656.04,Sem persona
+CUST-1434,Iara Pereira,Salvador,BA,40415-105,-12.927833,-38.519373,Salvador,Salvador 1,6.46,217.52,Hibernando
+CUST-1435,João Pereira,Goiânia,GO,74055-140,-16.692788,-49.267863,Goiânia,Goiânia 2,1.79,748.77,Hibernando
+CUST-1436,Iara Pereira,Salvador,BA,40140-130,-13.008623,-38.53112,Salvador,Salvador 2,2.07,585.81,Campeões
+CUST-1437,João Silva,Florianópolis,SC,88053-700,-27.423151,-48.493917,Florianópolis,Florianópolis 1,11.95,1138.57,Hibernando
+CUST-1438,Bruno Souza,São Paulo,SP,01308-000,-23.541276,-46.629491,São Paulo,São Paulo 2,3.66,441.12,Potenciais
+CUST-1439,Bruno Costa,Florianópolis,SC,88064-001,-27.749494,-48.51394,Florianópolis,Florianópolis 2,9.14,1388.01,Campeões
+CUST-1440,Elena Santos,Goiânia,GO,74605-050,-16.692628,-49.259549,Goiânia,Goiânia 2,2.23,215.38,Potenciais
+CUST-1441,Carla Pereira,Porto Alegre,RS,90420-160,-30.049586,-51.199024,Porto Alegre,Porto Alegre 1,1.64,381.46,Sem persona
+CUST-1442,João Oliveira,Florianópolis,SC,88062-480,-27.576526,-48.446687,Florianópolis,Florianópolis 1,5.77,100.23,Potenciais
+CUST-1443,Diego Santos,Goiânia,GO,74215-010,-16.676383,-49.254362,Goiânia,Goiânia 1,1.1,442.05,Potenciais
+CUST-1444,Hugo Pereira,Belo Horizonte,MG,31275-110,-19.854347,-43.977523,Belo Horizonte,Belo Horizonte 1,4.77,74.04,Potenciais
+CUST-1445,Iara Rodrigues,Goiânia,GO,74000-100,-16.68315,-49.256104,Goiânia,Goiânia 1,0.46,289.06,Hibernando
+CUST-1446,Carla Rodrigues,Salvador,BA,40020-010,-12.980995,-38.519046,Salvador,Salvador 2,1.38,187.51,Potenciais
+CUST-1447,Diego Ferreira,Belo Horizonte,MG,30110-030,-19.919763,-43.938945,Belo Horizonte,Belo Horizonte 1,3.55,739.08,Campeões
+CUST-1448,Hugo Souza,Florianópolis,SC,88020-200,-27.594099,-48.53795,Florianópolis,Florianópolis 1,11.04,276.55,Potenciais
+CUST-1449,Elena Rodrigues,Rio de Janeiro,RJ,20241-070,-22.910453,-43.178077,Rio de Janeiro,Rio de Janeiro 1,1.26,572.03,Potenciais
+CUST-1450,João Souza,Belo Horizonte,MG,31270-901,-19.864993,-43.96963,Belo Horizonte,Belo Horizonte 1,3.33,412.94,Potenciais
+CUST-1451,Carla Oliveira,Salvador,BA,41600-000,-12.98987,-38.450061,Salvador,Salvador 1,3.75,853.91,Campeões
+CUST-1452,Hugo Pereira,Curitiba,PR,82015-000,-25.371616,-49.339856,Curitiba,Curitiba 1,6.01,757.01,Campeões
+CUST-1453,Fabio Costa,Belo Horizonte,MG,30150-150,-19.923452,-43.935488,Belo Horizonte,Belo Horizonte 1,4.09,553.14,Campeões
+CUST-1454,Gisele Rodrigues,Florianópolis,SC,88056-300,-27.428451,-48.448378,Florianópolis,Florianópolis 1,10.82,230.93,Hibernando
+CUST-1455,Bruno Souza,Goiânia,GO,74000-010,-16.680767,-49.260381,Goiânia,Goiânia 1,0.42,150.2,Potenciais
+CUST-1456,Elena Silva,Rio de Janeiro,RJ,22460-030,-22.967409,-43.223895,Rio de Janeiro,Rio de Janeiro 2,4.38,1206.28,Campeões
+CUST-1457,João Costa,Florianópolis,SC,88058-100,-27.407561,-48.379447,Florianópolis,Florianópolis 1,15.18,11.37,Hibernando
+CUST-1458,Iara Souza,Curitiba,PR,80410-000,-25.416244,-49.262697,Curitiba,Curitiba 1,3.37,197.56,Potenciais
+CUST-1459,Iara Oliveira,Florianópolis,SC,88066-000,-27.735712,-48.50844,Florianópolis,Florianópolis 2,7.6,1098.18,Campeões
+CUST-1460,Hugo Santos,Goiânia,GO,74055-240,-16.695833,-49.268695,Goiânia,Goiânia 2,1.44,2116.04,Sem persona
+CUST-1461,Elena Souza,Rio de Janeiro,RJ,22610-010,-22.998323,-43.262651,Rio de Janeiro,Rio de Janeiro 2,1.86,375.76,Hibernando
+CUST-1462,Iara Oliveira,Goiânia,GO,74840-020,-16.726591,-49.317283,Goiânia,Goiânia 2,5.17,550.16,Campeões
+CUST-1463,Fabio Silva,Belo Horizonte,MG,30130-010,-19.929103,-43.932027,Belo Horizonte,Belo Horizonte 2,1.82,652.91,Campeões
+CUST-1464,Carla Silva,Goiânia,GO,74250-040,-16.688437,-49.254292,Goiânia,Goiânia 1,0.77,221.78,Campeões
+CUST-1465,Hugo Souza,Curitiba,PR,80020-160,-25.430002,-49.270521,Curitiba,Curitiba 2,3.43,751.28,Potenciais
+CUST-1466,Ana Rodrigues,São Paulo,SP,01426-001,-23.561694,-46.668713,São Paulo,São Paulo 2,4.61,921.92,Campeões
+CUST-1467,Fabio Ferreira,Florianópolis,SC,88020-410,-27.581061,-48.539485,Florianópolis,Florianópolis 1,10.21,397.28,Hibernando
+CUST-1468,Diego Costa,Belo Horizonte,MG,30110-030,-19.918595,-43.938052,Belo Horizonte,Belo Horizonte 1,3.48,752.85,Sem persona
+CUST-1469,Bruno Oliveira,Goiânia,GO,74130-010,-16.700262,-49.270508,Goiânia,Goiânia 2,0.91,479.65,Potenciais
+CUST-1470,Fabio Costa,Belo Horizonte,MG,30140-100,-19.938344,-43.930536,Belo Horizonte,Belo Horizonte 2,1.1,913.59,Campeões
+CUST-1471,Diego Silva,Porto Alegre,RS,90035-170,-30.022612,-51.200132,Porto Alegre,Porto Alegre 1,1.44,473.88,Potenciais
+CUST-1472,Gisele Costa,Belo Horizonte,MG,30130-010,-19.928279,-43.931365,Belo Horizonte,Belo Horizonte 2,1.93,98.82,Potenciais
+CUST-1473,João Oliveira,Porto Alegre,RS,90619-900,-30.04942,-51.176952,Porto Alegre,Porto Alegre 1,2.43,73.66,Hibernando
+CUST-1474,Iara Oliveira,Florianópolis,SC,88048-100,-27.651773,-48.486384,Florianópolis,Florianópolis 2,2.86,544.79,Hibernando
+CUST-1475,Diego Rodrigues,Goiânia,GO,74040-070,-16.683862,-49.262114,Goiânia,Goiânia 1,0.21,261.65,Potenciais
+CUST-1476,Diego Silva,São Paulo,SP,01019-900,-23.546585,-46.638747,São Paulo,São Paulo 2,3.33,363.52,Potenciais
+CUST-1477,Diego Oliveira,Florianópolis,SC,88020-040,-27.593336,-48.549054,Florianópolis,Florianópolis 2,9.11,914.31,Campeões
+CUST-1478,Fabio Silva,Goiânia,GO,74000-010,-16.679858,-49.25929,Goiânia,Goiânia 1,0.53,817.67,Campeões
+CUST-1479,Carla Oliveira,Florianópolis,SC,88063-000,-27.687797,-48.47678,Florianópolis,Florianópolis 2,3.94,343.8,Potenciais
+CUST-1480,Diego Pereira,São Paulo,SP,05002-000,-23.527241,-46.699774,São Paulo,São Paulo 1,4.48,337.08,Potenciais
+CUST-1481,Diego Oliveira,Florianópolis,SC,88010-110,-27.597231,-48.549529,Florianópolis,Florianópolis 2,8.75,49.66,Hibernando
+CUST-1482,Gisele Ferreira,Salvador,BA,40415-105,-12.924816,-38.518236,Salvador,Salvador 1,6.59,430.97,Potenciais
+CUST-1483,Iara Oliveira,Belo Horizonte,MG,31365-000,-19.856545,-43.982221,Belo Horizonte,Belo Horizonte 1,4.83,711.27,Campeões
+CUST-1484,Fabio Souza,Salvador,BA,41635-185,-12.944253,-38.377108,Salvador,Salvador 1,10.74,406.72,Potenciais
+CUST-1485,Diego Costa,Rio de Janeiro,RJ,20531-590,-22.932917,-43.289982,Rio de Janeiro,Rio de Janeiro 2,6.04,533.04,Campeões
+CUST-1486,Hugo Santos,Salvador,BA,41600-005,-12.927254,-38.384981,Salvador,Salvador 1,10.52,520.24,Hibernando
+CUST-1487,Fabio Costa,Porto Alegre,RS,90010-181,-30.031438,-51.226853,Porto Alegre,Porto Alegre 2,0.78,439.2,Hibernando
+CUST-1488,João Oliveira,São Paulo,SP,02377-000,-23.389329,-46.642317,São Paulo,São Paulo 1,13.15,677.93,Potenciais
+CUST-1489,Carla Rodrigues,Goiânia,GO,74000-010,-16.682329,-49.260137,Goiânia,Goiânia 1,0.24,1161.39,Sem persona
+CUST-1490,Ana Pereira,Porto Alegre,RS,90020-020,-30.03059,-51.229259,Porto Alegre,Porto Alegre 2,0.73,951.3,Campeões
+CUST-1491,Hugo Oliveira,Florianópolis,SC,88062-400,-27.607809,-48.441886,Florianópolis,Florianópolis 1,9.27,218.46,Hibernando
+CUST-1492,Elena Silva,Porto Alegre,RS,90010-120,-30.031769,-51.226949,Porto Alegre,Porto Alegre 2,0.75,532.41,Hibernando
+CUST-1493,Iara Silva,Goiânia,GO,74000-040,-16.684881,-49.260996,Goiânia,Goiânia 1,0.09,432.93,Hibernando
+CUST-1494,Elena Oliveira,Goiânia,GO,74250-010,-16.697193,-49.25276,Goiânia,Goiânia 2,2.45,526.03,Campeões
+CUST-1495,Carla Oliveira,Goiânia,GO,74645-540,-16.709123,-49.29185,Goiânia,Goiânia 2,2.04,365.81,Potenciais
+CUST-1496,Carla Souza,Goiânia,GO,74535-240,-16.698079,-49.279136,Goiânia,Goiânia 2,1.32,722.26,Campeões
+CUST-1497,Ana Pereira,Goiânia,GO,74673-020,-16.708353,-49.29265,Goiânia,Goiânia 2,2.12,90.36,Potenciais
+CUST-1498,Iara Oliveira,Salvador,BA,40140-100,-13.010302,-38.531863,Salvador,Salvador 2,2.27,371.3,Potenciais
+CUST-1499,Diego Santos,Curitiba,PR,80020-080,-25.425463,-49.269881,Curitiba,Curitiba 2,3.91,1207.67,Sem persona

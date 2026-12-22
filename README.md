@@ -78,4 +78,23 @@ Expandimos a visão para incluir dados **Psicográficos**.
    Abra os notebooks na ordem numérica (`Notebook 01` ao `04`) para entender a evolução do raciocínio e da construção do modelo.
 
 ---
+
+## 🔄 Como Usar com Outro Dataset
+
+1. Coloque os arquivos em uma pasta, por exemplo `data/mydata/` (fora do Git):
+
+   | Arquivo | Colunas obrigatórias | Opcionais |
+   | :--- | :--- | :--- |
+   | `df_clientes.csv` | `cliente_id`, `cidade`, `estado`, `latitude`, `longitude` | `nome`, `cep`, `data_nascimento`, `data_cadastro` |
+   | `df_vendas.csv` | `cliente_id`, `data_venda`, `qtd_vendida`, `preco_praticado` | `pedido_id`, `produto_id` |
+   | `df_produtos.csv` (opcional) | `produto_id` | `nome`, `categoria`, `preco_base` |
+
+2. Ajuste `notebooks/config.py`: `PASTA_DADOS`, `DATA_REFERENCIA`, formato dos CSVs, nomes de colunas, número de territórios e tamanho das carteiras.
+3. Reinicie o kernel e rode os notebooks na ordem: `01`, `02`, `03`, `05`, `06`, `07`, `08` (o `04` é experimental).
+
+Se faltar uma coluna ou houver valores inválidos, o Notebook 01 para e lista os problemas. A apresentação (`apresentar.html`) não é atualizada automaticamente.
+
+> ⚠️ Com dados reais, os notebooks salvam nomes e localização de clientes nas saídas. Limpe as saídas antes de commitar.
+
+---
 *Desenvolvido como um estudo de caso prático para Marketing Analytics e Data Science.*

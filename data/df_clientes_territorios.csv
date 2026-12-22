@@ -1,0 +1,501 @@
+cliente_id,nome,cidade,uf_real,Persona,receita,regiao_atual,territorio,cidade_base,muda
+CUST-1000,Gisele Souza,Florianópolis,SC,Campeões,500.67,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1001,Gisele Santos,Curitiba,PR,Campeões,700.57,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1002,Hugo Rodrigues,Porto Alegre,RS,Potenciais,246.12,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1003,Fabio Santos,Rio de Janeiro,RJ,Potenciais,619.02,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1004,Fabio Pereira,Rio de Janeiro,RJ,Potenciais,454.61,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1005,Carla Souza,Florianópolis,SC,Hibernando,638.52,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1006,Iara Ferreira,Rio de Janeiro,RJ,Potenciais,520.87,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1007,João Silva,Salvador,BA,Hibernando,883.8,BA,GO + BA,Goiânia,True
+CUST-1008,Gisele Souza,São Paulo,SP,Campeões,645.74,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1009,Diego Santos,Curitiba,PR,Potenciais,478.81,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1010,Fabio Pereira,Rio de Janeiro,RJ,Campeões,1015.26,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1011,Diego Costa,São Paulo,SP,Campeões,458.77,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1012,Hugo Pereira,Rio de Janeiro,RJ,Potenciais,337.44,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1013,Iara Souza,Salvador,BA,Campeões,825.4,BA,GO + BA,Goiânia,True
+CUST-1014,Ana Silva,Goiânia,GO,Potenciais,116.65,GO,GO + BA,Goiânia,False
+CUST-1015,Carla Silva,Florianópolis,SC,Potenciais,471.21,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1016,João Ferreira,Goiânia,GO,Campeões,1480.13,GO,GO + BA,Goiânia,False
+CUST-1017,Bruno Silva,Florianópolis,SC,Hibernando,244.9,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1018,Carla Souza,Belo Horizonte,MG,Hibernando,864.96,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1019,Elena Ferreira,Salvador,BA,Hibernando,167.02,BA,GO + BA,Goiânia,True
+CUST-1020,Gisele Oliveira,Curitiba,PR,Campeões,1168.79,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1021,Carla Ferreira,Curitiba,PR,Campeões,1374.85,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1022,Elena Ferreira,Curitiba,PR,Hibernando,399.8,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1023,Gisele Oliveira,Florianópolis,SC,Hibernando,163.7,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1024,Iara Pereira,Curitiba,PR,Campeões,970.88,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1025,João Ferreira,São Paulo,SP,Hibernando,518.33,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1026,Iara Oliveira,Salvador,BA,Hibernando,503.01,BA,GO + BA,Goiânia,True
+CUST-1027,Fabio Rodrigues,Rio de Janeiro,RJ,Hibernando,123.49,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1028,Hugo Ferreira,São Paulo,SP,Hibernando,357.02,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1029,Diego Silva,Salvador,BA,Potenciais,79.15,BA,GO + BA,Goiânia,True
+CUST-1030,Bruno Oliveira,São Paulo,SP,Potenciais,153.95,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1031,Bruno Santos,São Paulo,SP,Potenciais,569.4,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1032,Carla Costa,Porto Alegre,RS,Potenciais,178.41,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1033,Gisele Souza,Goiânia,GO,Potenciais,566.37,GO,GO + BA,Goiânia,False
+CUST-1034,Elena Souza,São Paulo,SP,Campeões,889.89,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1035,Iara Souza,Curitiba,PR,Campeões,831.83,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1036,Diego Oliveira,Salvador,BA,Potenciais,139.4,BA,GO + BA,Goiânia,True
+CUST-1037,Diego Silva,São Paulo,SP,Campeões,1163.55,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1038,Iara Silva,Salvador,BA,Campeões,1291.69,BA,GO + BA,Goiânia,True
+CUST-1039,João Rodrigues,Goiânia,GO,Potenciais,335.05,GO,GO + BA,Goiânia,False
+CUST-1040,Elena Pereira,Belo Horizonte,MG,Campeões,758.54,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1041,Carla Souza,São Paulo,SP,Campeões,845.41,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1042,Hugo Souza,Goiânia,GO,Campeões,352.83,GO,GO + BA,Goiânia,False
+CUST-1043,Iara Oliveira,Porto Alegre,RS,Potenciais,553.57,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1044,Carla Rodrigues,São Paulo,SP,Hibernando,393.99,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1045,Elena Rodrigues,São Paulo,SP,Potenciais,181.25,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1046,Ana Rodrigues,Porto Alegre,RS,Campeões,926.08,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1047,Fabio Costa,Rio de Janeiro,RJ,Campeões,732.44,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1048,Elena Costa,Belo Horizonte,MG,Campeões,794.05,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1049,Diego Oliveira,Porto Alegre,RS,Campeões,1169.69,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1050,Elena Costa,Florianópolis,SC,Campeões,884.76,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1051,Ana Costa,Curitiba,PR,Campeões,879.71,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1052,Elena Rodrigues,São Paulo,SP,Potenciais,69.18,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1053,João Ferreira,Goiânia,GO,Campeões,1331.74,GO,GO + BA,Goiânia,False
+CUST-1054,Bruno Rodrigues,Rio de Janeiro,RJ,Potenciais,519.19,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1055,Bruno Santos,Goiânia,GO,Hibernando,907.38,GO,GO + BA,Goiânia,False
+CUST-1056,Gisele Pereira,São Paulo,SP,Campeões,679.03,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1057,Hugo Pereira,Florianópolis,SC,Potenciais,410.99,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1058,Diego Silva,Belo Horizonte,MG,Sem persona,37.74,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1059,Gisele Ferreira,Salvador,BA,Potenciais,523.74,BA,GO + BA,Goiânia,True
+CUST-1060,Fabio Oliveira,Porto Alegre,RS,Hibernando,688.04,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1061,Ana Souza,Florianópolis,SC,Campeões,690.63,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1062,Ana Rodrigues,Salvador,BA,Campeões,596.61,BA,GO + BA,Goiânia,True
+CUST-1063,Diego Costa,Belo Horizonte,MG,Campeões,975.31,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1064,Gisele Rodrigues,Porto Alegre,RS,Hibernando,435.83,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1065,Carla Silva,Salvador,BA,Hibernando,367.82,BA,GO + BA,Goiânia,True
+CUST-1066,João Pereira,Curitiba,PR,Potenciais,504.3,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1067,Elena Silva,Goiânia,GO,Potenciais,723.0,GO,GO + BA,Goiânia,False
+CUST-1068,Fabio Rodrigues,Salvador,BA,Hibernando,399.75,BA,GO + BA,Goiânia,True
+CUST-1069,Elena Costa,Goiânia,GO,Campeões,867.72,GO,GO + BA,Goiânia,False
+CUST-1070,Carla Pereira,Salvador,BA,Campeões,1047.52,BA,GO + BA,Goiânia,True
+CUST-1071,Ana Costa,Rio de Janeiro,RJ,Potenciais,85.97,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1072,João Rodrigues,Porto Alegre,RS,Potenciais,464.19,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1073,Elena Ferreira,Curitiba,PR,Campeões,1295.19,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1074,João Santos,Florianópolis,SC,Campeões,947.31,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1075,Diego Rodrigues,Curitiba,PR,Potenciais,454.07,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1076,Hugo Souza,Florianópolis,SC,Campeões,1234.87,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1077,Carla Silva,Florianópolis,SC,Hibernando,322.64,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1078,Bruno Pereira,Rio de Janeiro,RJ,Potenciais,454.74,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1079,Hugo Pereira,Salvador,BA,Hibernando,741.62,BA,GO + BA,Goiânia,True
+CUST-1080,Diego Santos,Goiânia,GO,Potenciais,54.06,GO,GO + BA,Goiânia,False
+CUST-1081,Diego Silva,Goiânia,GO,Campeões,946.67,GO,GO + BA,Goiânia,False
+CUST-1082,Carla Silva,Salvador,BA,Campeões,607.22,BA,GO + BA,Goiânia,True
+CUST-1083,Elena Souza,Belo Horizonte,MG,Potenciais,62.24,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1084,Iara Costa,Florianópolis,SC,Sem persona,1771.95,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1085,Carla Silva,Salvador,BA,Campeões,1338.34,BA,GO + BA,Goiânia,True
+CUST-1086,Diego Oliveira,Curitiba,PR,Potenciais,641.17,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1087,Iara Souza,Goiânia,GO,Potenciais,220.85,GO,GO + BA,Goiânia,False
+CUST-1088,Iara Ferreira,Porto Alegre,RS,Potenciais,86.93,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1089,João Pereira,Rio de Janeiro,RJ,Potenciais,326.36,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1090,Iara Santos,Salvador,BA,Campeões,1361.1,BA,GO + BA,Goiânia,True
+CUST-1091,Hugo Santos,Florianópolis,SC,Potenciais,65.58,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1092,Elena Costa,Porto Alegre,RS,Hibernando,217.46,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1093,Diego Silva,Curitiba,PR,Sem persona,1380.65,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1094,Fabio Souza,Belo Horizonte,MG,Hibernando,715.9,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1095,João Santos,Rio de Janeiro,RJ,Campeões,904.61,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1096,João Souza,Florianópolis,SC,Potenciais,714.09,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1097,Iara Ferreira,Porto Alegre,RS,Campeões,865.09,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1098,Elena Costa,Florianópolis,SC,Potenciais,203.55,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1099,Elena Rodrigues,Curitiba,PR,Potenciais,708.06,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1100,Carla Oliveira,São Paulo,SP,Campeões,943.71,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1101,Ana Pereira,São Paulo,SP,Potenciais,231.53,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1102,João Rodrigues,Goiânia,GO,Potenciais,29.93,GO,GO + BA,Goiânia,False
+CUST-1103,João Souza,Rio de Janeiro,RJ,Campeões,858.05,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1104,Elena Silva,São Paulo,SP,Potenciais,199.72,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1105,Elena Souza,Florianópolis,SC,Campeões,650.19,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1106,Fabio Santos,Rio de Janeiro,RJ,Hibernando,24.51,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1107,João Rodrigues,Goiânia,GO,Campeões,1231.69,GO,GO + BA,Goiânia,False
+CUST-1108,Ana Costa,Belo Horizonte,MG,Hibernando,518.31,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1109,Elena Santos,São Paulo,SP,Potenciais,14.15,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1110,Ana Santos,Curitiba,PR,Potenciais,194.11,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1111,Ana Pereira,Salvador,BA,Potenciais,657.31,BA,GO + BA,Goiânia,True
+CUST-1112,Elena Pereira,Florianópolis,SC,Campeões,950.03,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1113,Iara Costa,Porto Alegre,RS,Potenciais,64.78,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1114,Ana Silva,Goiânia,GO,Campeões,786.35,GO,GO + BA,Goiânia,False
+CUST-1115,Gisele Santos,São Paulo,SP,Campeões,600.3,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1116,Fabio Souza,São Paulo,SP,Potenciais,197.76,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1117,Gisele Ferreira,Belo Horizonte,MG,Campeões,1088.43,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1118,Gisele Costa,Rio de Janeiro,RJ,Potenciais,411.03,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1119,Bruno Costa,Porto Alegre,RS,Potenciais,299.2,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1120,Ana Rodrigues,Belo Horizonte,MG,Campeões,1589.7,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1121,Ana Pereira,Rio de Janeiro,RJ,Potenciais,559.57,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1122,Ana Souza,Florianópolis,SC,Potenciais,180.78,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1123,Bruno Pereira,Belo Horizonte,MG,Sem persona,202.94,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1124,Iara Ferreira,Goiânia,GO,Hibernando,64.18,GO,GO + BA,Goiânia,False
+CUST-1125,Diego Rodrigues,Florianópolis,SC,Campeões,840.94,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1126,Bruno Pereira,Rio de Janeiro,RJ,Sem persona,66.04,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1127,João Pereira,São Paulo,SP,Potenciais,216.23,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1128,João Costa,Belo Horizonte,MG,Hibernando,447.22,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1129,Iara Santos,Porto Alegre,RS,Potenciais,398.8,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1130,Ana Santos,Florianópolis,SC,Sem persona,0.0,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1131,Diego Ferreira,Curitiba,PR,Hibernando,27.26,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1132,Gisele Costa,Belo Horizonte,MG,Potenciais,210.24,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1133,Hugo Oliveira,Salvador,BA,Potenciais,398.87,BA,GO + BA,Goiânia,True
+CUST-1134,Bruno Santos,São Paulo,SP,Campeões,881.36,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1135,Gisele Pereira,Porto Alegre,RS,Campeões,1310.25,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1136,João Costa,São Paulo,SP,Potenciais,200.78,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1137,Diego Santos,Curitiba,PR,Campeões,1359.47,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1138,Fabio Santos,Rio de Janeiro,RJ,Campeões,1019.83,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1139,Iara Pereira,Belo Horizonte,MG,Potenciais,466.66,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1140,Hugo Oliveira,Porto Alegre,RS,Campeões,836.48,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1141,Elena Costa,Belo Horizonte,MG,Potenciais,659.28,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1142,Hugo Ferreira,Goiânia,GO,Campeões,1218.51,GO,GO + BA,Goiânia,False
+CUST-1143,Elena Souza,Curitiba,PR,Hibernando,92.53,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1144,Diego Ferreira,Porto Alegre,RS,Hibernando,390.73,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1145,Carla Costa,Rio de Janeiro,RJ,Hibernando,664.98,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1146,Carla Pereira,Belo Horizonte,MG,Hibernando,387.04,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1147,Diego Silva,Rio de Janeiro,RJ,Campeões,1173.28,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1148,Fabio Pereira,São Paulo,SP,Potenciais,296.69,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1149,Fabio Santos,Rio de Janeiro,RJ,Campeões,738.44,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1150,Hugo Santos,São Paulo,SP,Hibernando,543.29,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1151,Hugo Costa,Florianópolis,SC,Hibernando,190.16,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1152,Bruno Costa,Curitiba,PR,Hibernando,380.76,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1153,Carla Oliveira,Florianópolis,SC,Potenciais,338.43,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1154,Hugo Oliveira,Belo Horizonte,MG,Campeões,1176.25,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1155,Elena Pereira,São Paulo,SP,Campeões,794.0,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1156,João Silva,Porto Alegre,RS,Potenciais,709.4,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1157,Carla Pereira,São Paulo,SP,Campeões,1297.22,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1158,Iara Silva,Goiânia,GO,Potenciais,166.32,GO,GO + BA,Goiânia,False
+CUST-1159,Carla Ferreira,Belo Horizonte,MG,Campeões,988.46,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1160,Hugo Santos,São Paulo,SP,Potenciais,188.39,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1161,Diego Costa,São Paulo,SP,Campeões,561.73,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1162,Ana Pereira,Porto Alegre,RS,Campeões,1035.38,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1163,Bruno Santos,Porto Alegre,RS,Sem persona,293.04,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1164,Diego Pereira,Florianópolis,SC,Campeões,623.8,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1165,Diego Souza,Belo Horizonte,MG,Potenciais,359.73,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1166,Diego Souza,Belo Horizonte,MG,Hibernando,866.0,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1167,João Rodrigues,Rio de Janeiro,RJ,Potenciais,789.14,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1168,João Pereira,Curitiba,PR,Hibernando,395.04,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1169,Diego Rodrigues,Rio de Janeiro,RJ,Hibernando,615.56,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1170,Ana Souza,Porto Alegre,RS,Hibernando,818.81,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1171,Hugo Silva,Florianópolis,SC,Potenciais,470.49,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1172,Elena Santos,Salvador,BA,Campeões,478.47,BA,GO + BA,Goiânia,True
+CUST-1173,Fabio Ferreira,São Paulo,SP,Hibernando,534.05,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1174,Elena Silva,Curitiba,PR,Campeões,1000.06,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1175,Iara Santos,Rio de Janeiro,RJ,Hibernando,419.97,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1176,Ana Rodrigues,Porto Alegre,RS,Potenciais,368.41,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1177,Hugo Silva,São Paulo,SP,Campeões,780.62,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1178,Fabio Santos,São Paulo,SP,Potenciais,101.24,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1179,Diego Silva,Goiânia,GO,Potenciais,513.53,GO,GO + BA,Goiânia,False
+CUST-1180,Ana Ferreira,Belo Horizonte,MG,Campeões,1280.95,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1181,Hugo Oliveira,Florianópolis,SC,Campeões,1094.67,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1182,Hugo Oliveira,Porto Alegre,RS,Potenciais,87.58,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1183,Ana Santos,São Paulo,SP,Potenciais,351.09,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1184,Hugo Pereira,Rio de Janeiro,RJ,Potenciais,69.64,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1185,Carla Costa,Curitiba,PR,Potenciais,502.34,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1186,Bruno Ferreira,Belo Horizonte,MG,Campeões,648.06,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1187,Hugo Ferreira,Salvador,BA,Hibernando,792.23,BA,GO + BA,Goiânia,True
+CUST-1188,Elena Oliveira,Belo Horizonte,MG,Potenciais,82.56,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1189,Hugo Costa,Florianópolis,SC,Campeões,816.61,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1190,Gisele Rodrigues,Salvador,BA,Hibernando,572.96,BA,GO + BA,Goiânia,True
+CUST-1191,Elena Oliveira,Curitiba,PR,Potenciais,130.49,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1192,Bruno Santos,Salvador,BA,Potenciais,337.25,BA,GO + BA,Goiânia,True
+CUST-1193,Bruno Oliveira,Florianópolis,SC,Potenciais,144.32,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1194,Fabio Rodrigues,Belo Horizonte,MG,Potenciais,105.25,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1195,Diego Santos,Porto Alegre,RS,Potenciais,387.52,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1196,Hugo Oliveira,Belo Horizonte,MG,Potenciais,630.32,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1197,Ana Costa,Salvador,BA,Hibernando,298.1,BA,GO + BA,Goiânia,True
+CUST-1198,Iara Costa,Rio de Janeiro,RJ,Campeões,837.77,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1199,Bruno Ferreira,Florianópolis,SC,Hibernando,181.49,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1200,João Souza,São Paulo,SP,Campeões,1115.79,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1201,Fabio Santos,Belo Horizonte,MG,Hibernando,341.25,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1202,Iara Ferreira,Florianópolis,SC,Campeões,774.75,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1203,Iara Pereira,Porto Alegre,RS,Potenciais,594.2,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1204,Bruno Souza,Curitiba,PR,Hibernando,615.14,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1205,Carla Santos,Goiânia,GO,Potenciais,325.72,GO,GO + BA,Goiânia,False
+CUST-1206,Diego Silva,Rio de Janeiro,RJ,Hibernando,99.65,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1207,Gisele Ferreira,São Paulo,SP,Hibernando,406.57,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1208,João Souza,Belo Horizonte,MG,Potenciais,741.83,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1209,Ana Costa,Rio de Janeiro,RJ,Potenciais,628.9,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1210,Elena Silva,Florianópolis,SC,Potenciais,589.52,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1211,Hugo Santos,Florianópolis,SC,Potenciais,224.74,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1212,Carla Costa,Curitiba,PR,Potenciais,306.82,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1213,Ana Pereira,Porto Alegre,RS,Potenciais,555.69,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1214,Hugo Oliveira,Florianópolis,SC,Campeões,1020.05,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1215,Fabio Rodrigues,Salvador,BA,Hibernando,44.61,BA,GO + BA,Goiânia,True
+CUST-1216,João Silva,Goiânia,GO,Sem persona,458.6,GO,GO + BA,Goiânia,False
+CUST-1217,Gisele Silva,Salvador,BA,Campeões,891.42,BA,GO + BA,Goiânia,True
+CUST-1218,Elena Ferreira,Belo Horizonte,MG,Campeões,980.79,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1219,Gisele Pereira,Porto Alegre,RS,Hibernando,23.12,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1220,Hugo Oliveira,Florianópolis,SC,Hibernando,193.38,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1221,Hugo Santos,Goiânia,GO,Potenciais,259.83,GO,GO + BA,Goiânia,False
+CUST-1222,Ana Souza,Goiânia,GO,Potenciais,266.17,GO,GO + BA,Goiânia,False
+CUST-1223,João Souza,Porto Alegre,RS,Sem persona,7.77,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1224,Gisele Pereira,Belo Horizonte,MG,Sem persona,543.68,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1225,Gisele Costa,Curitiba,PR,Campeões,1152.4,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1226,Iara Rodrigues,São Paulo,SP,Potenciais,553.38,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1227,Gisele Souza,Florianópolis,SC,Campeões,1337.44,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1228,Hugo Costa,Goiânia,GO,Hibernando,598.21,GO,GO + BA,Goiânia,False
+CUST-1229,Ana Pereira,Goiânia,GO,Hibernando,433.95,GO,GO + BA,Goiânia,False
+CUST-1230,Diego Souza,Belo Horizonte,MG,Campeões,892.42,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1231,Fabio Ferreira,Porto Alegre,RS,Potenciais,29.44,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1232,Bruno Silva,Curitiba,PR,Sem persona,2047.56,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1233,Fabio Pereira,Rio de Janeiro,RJ,Potenciais,371.34,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1234,Iara Santos,Florianópolis,SC,Sem persona,69.3,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1235,Fabio Ferreira,Rio de Janeiro,RJ,Sem persona,1680.67,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1236,Ana Pereira,Porto Alegre,RS,Hibernando,646.06,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1237,Ana Rodrigues,Florianópolis,SC,Potenciais,221.72,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1238,Iara Silva,São Paulo,SP,Campeões,763.3,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1239,Hugo Oliveira,São Paulo,SP,Hibernando,54.61,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1240,Bruno Souza,Florianópolis,SC,Hibernando,373.79,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1241,Bruno Rodrigues,Florianópolis,SC,Hibernando,40.68,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1242,João Santos,Florianópolis,SC,Campeões,1248.24,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1243,Ana Santos,Belo Horizonte,MG,Campeões,594.72,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1244,João Oliveira,Florianópolis,SC,Campeões,647.51,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1245,Ana Costa,São Paulo,SP,Campeões,786.56,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1246,Iara Pereira,Curitiba,PR,Potenciais,14.5,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1247,Fabio Souza,São Paulo,SP,Hibernando,718.36,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1248,Carla Ferreira,Florianópolis,SC,Potenciais,462.81,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1249,Gisele Ferreira,Florianópolis,SC,Potenciais,760.22,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1250,Gisele Santos,São Paulo,SP,Hibernando,571.29,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1251,Ana Rodrigues,Goiânia,GO,Potenciais,707.67,GO,GO + BA,Goiânia,False
+CUST-1252,Fabio Oliveira,Rio de Janeiro,RJ,Campeões,1368.59,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1253,Elena Pereira,Rio de Janeiro,RJ,Campeões,1010.28,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1254,Diego Oliveira,Rio de Janeiro,RJ,Potenciais,726.0,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1255,Hugo Oliveira,Florianópolis,SC,Campeões,737.62,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1256,Diego Oliveira,Belo Horizonte,MG,Potenciais,32.91,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1257,Ana Costa,Rio de Janeiro,RJ,Sem persona,8.21,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1258,Bruno Costa,São Paulo,SP,Sem persona,28.34,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1259,Gisele Ferreira,Goiânia,GO,Campeões,422.29,GO,GO + BA,Goiânia,False
+CUST-1260,Bruno Ferreira,São Paulo,SP,Potenciais,486.74,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1261,Hugo Souza,Curitiba,PR,Potenciais,574.47,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1262,Fabio Oliveira,Curitiba,PR,Potenciais,424.19,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1263,Fabio Ferreira,Goiânia,GO,Hibernando,555.15,GO,GO + BA,Goiânia,False
+CUST-1264,Bruno Ferreira,Porto Alegre,RS,Potenciais,351.89,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1265,Iara Silva,Porto Alegre,RS,Potenciais,219.52,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1266,Bruno Souza,Curitiba,PR,Potenciais,667.36,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1267,João Oliveira,Porto Alegre,RS,Sem persona,574.97,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1268,Gisele Silva,Porto Alegre,RS,Potenciais,69.43,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1269,Iara Souza,Belo Horizonte,MG,Campeões,1015.2,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1270,Ana Rodrigues,Porto Alegre,RS,Campeões,1040.83,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1271,Fabio Rodrigues,São Paulo,SP,Hibernando,392.38,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1272,Hugo Oliveira,Curitiba,PR,Campeões,1203.2,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1273,Iara Costa,Curitiba,PR,Potenciais,384.45,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1274,Diego Silva,Rio de Janeiro,RJ,Campeões,749.27,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1275,Ana Silva,Rio de Janeiro,RJ,Hibernando,54.06,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1276,Fabio Ferreira,Rio de Janeiro,RJ,Potenciais,407.0,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1277,Bruno Ferreira,Belo Horizonte,MG,Potenciais,93.1,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1278,Carla Oliveira,Salvador,BA,Hibernando,297.12,BA,GO + BA,Goiânia,True
+CUST-1279,Iara Santos,Porto Alegre,RS,Potenciais,44.87,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1280,Diego Costa,Curitiba,PR,Campeões,764.66,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1281,Fabio Santos,Curitiba,PR,Potenciais,583.66,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1282,João Costa,Florianópolis,SC,Potenciais,191.72,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1283,Iara Pereira,Curitiba,PR,Campeões,521.14,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1284,Hugo Pereira,Rio de Janeiro,RJ,Campeões,689.7,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1285,Fabio Santos,São Paulo,SP,Campeões,1346.51,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1286,Carla Souza,Salvador,BA,Potenciais,512.32,BA,GO + BA,Goiânia,True
+CUST-1287,Ana Ferreira,Rio de Janeiro,RJ,Potenciais,628.87,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1288,Hugo Souza,Curitiba,PR,Hibernando,281.69,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1289,Hugo Santos,Rio de Janeiro,RJ,Campeões,1062.43,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1290,Elena Santos,Curitiba,PR,Hibernando,61.71,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1291,Fabio Ferreira,Florianópolis,SC,Potenciais,308.41,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1292,Carla Pereira,Rio de Janeiro,RJ,Hibernando,5.48,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1293,Hugo Souza,Porto Alegre,RS,Potenciais,267.1,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1294,Bruno Ferreira,Porto Alegre,RS,Potenciais,264.47,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1295,Hugo Ferreira,São Paulo,SP,Campeões,1163.97,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1296,Iara Silva,Salvador,BA,Potenciais,383.99,BA,GO + BA,Goiânia,True
+CUST-1297,Ana Rodrigues,Salvador,BA,Sem persona,68.93,BA,GO + BA,Goiânia,True
+CUST-1298,João Oliveira,Curitiba,PR,Campeões,891.86,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1299,Iara Silva,São Paulo,SP,Hibernando,4.92,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1300,Iara Rodrigues,Florianópolis,SC,Potenciais,106.47,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1301,Elena Souza,Goiânia,GO,Campeões,794.1,GO,GO + BA,Goiânia,False
+CUST-1302,Fabio Souza,São Paulo,SP,Potenciais,319.45,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1303,Elena Souza,Porto Alegre,RS,Campeões,659.0,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1304,Elena Pereira,Curitiba,PR,Potenciais,305.92,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1305,João Souza,Porto Alegre,RS,Potenciais,179.98,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1306,Bruno Silva,Salvador,BA,Campeões,1111.78,BA,GO + BA,Goiânia,True
+CUST-1307,Bruno Ferreira,Porto Alegre,RS,Potenciais,556.59,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1308,Diego Rodrigues,Salvador,BA,Potenciais,476.88,BA,GO + BA,Goiânia,True
+CUST-1309,Hugo Pereira,Rio de Janeiro,RJ,Potenciais,735.73,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1310,Ana Ferreira,São Paulo,SP,Sem persona,1719.69,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1311,João Rodrigues,Goiânia,GO,Hibernando,172.07,GO,GO + BA,Goiânia,False
+CUST-1312,Iara Costa,Goiânia,GO,Campeões,1306.85,GO,GO + BA,Goiânia,False
+CUST-1313,Elena Rodrigues,Rio de Janeiro,RJ,Potenciais,512.04,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1314,Fabio Ferreira,Florianópolis,SC,Potenciais,436.3,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1315,Iara Pereira,Florianópolis,SC,Hibernando,623.43,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1316,Fabio Costa,São Paulo,SP,Potenciais,655.81,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1317,Gisele Oliveira,Salvador,BA,Potenciais,560.25,BA,GO + BA,Goiânia,True
+CUST-1318,Iara Pereira,Florianópolis,SC,Campeões,699.08,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1319,Carla Souza,São Paulo,SP,Potenciais,736.48,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1320,Carla Souza,Porto Alegre,RS,Campeões,880.24,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1321,João Santos,Goiânia,GO,Campeões,794.86,GO,GO + BA,Goiânia,False
+CUST-1322,Bruno Costa,Curitiba,PR,Hibernando,769.09,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1323,Elena Santos,Salvador,BA,Campeões,1233.7,BA,GO + BA,Goiânia,True
+CUST-1324,Gisele Costa,Belo Horizonte,MG,Potenciais,95.08,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1325,Gisele Rodrigues,Belo Horizonte,MG,Potenciais,714.43,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1326,Carla Ferreira,Porto Alegre,RS,Potenciais,203.13,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1327,Diego Rodrigues,Salvador,BA,Campeões,1246.89,BA,GO + BA,Goiânia,True
+CUST-1328,Carla Rodrigues,Rio de Janeiro,RJ,Campeões,1045.38,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1329,Ana Pereira,Salvador,BA,Potenciais,18.68,BA,GO + BA,Goiânia,True
+CUST-1330,João Ferreira,Rio de Janeiro,RJ,Campeões,1263.67,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1331,João Rodrigues,São Paulo,SP,Campeões,718.7,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1332,Hugo Pereira,Porto Alegre,RS,Hibernando,12.89,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1333,Iara Santos,Rio de Janeiro,RJ,Potenciais,63.5,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1334,Hugo Rodrigues,Curitiba,PR,Hibernando,772.58,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1335,Bruno Rodrigues,Rio de Janeiro,RJ,Hibernando,449.14,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1336,Carla Souza,São Paulo,SP,Campeões,947.24,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1337,Carla Souza,Florianópolis,SC,Potenciais,119.77,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1338,Carla Souza,Porto Alegre,RS,Hibernando,730.87,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1339,Iara Costa,Rio de Janeiro,RJ,Potenciais,379.56,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1340,Carla Santos,Salvador,BA,Hibernando,1429.17,BA,GO + BA,Goiânia,True
+CUST-1341,Hugo Souza,Rio de Janeiro,RJ,Sem persona,72.06,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1342,Gisele Pereira,Curitiba,PR,Potenciais,47.24,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1343,Carla Silva,São Paulo,SP,Campeões,854.9,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1344,Bruno Souza,Goiânia,GO,Sem persona,1033.64,GO,GO + BA,Goiânia,False
+CUST-1345,Fabio Rodrigues,Porto Alegre,RS,Potenciais,221.79,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1346,Fabio Santos,Belo Horizonte,MG,Potenciais,467.83,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1347,Bruno Ferreira,Rio de Janeiro,RJ,Campeões,908.67,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1348,Diego Pereira,Goiânia,GO,Hibernando,63.2,GO,GO + BA,Goiânia,False
+CUST-1349,João Costa,Goiânia,GO,Potenciais,538.74,GO,GO + BA,Goiânia,False
+CUST-1350,Hugo Souza,Curitiba,PR,Sem persona,1655.19,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1351,Carla Rodrigues,Curitiba,PR,Hibernando,49.23,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1352,Ana Silva,São Paulo,SP,Potenciais,468.31,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1353,Elena Rodrigues,Porto Alegre,RS,Potenciais,152.02,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1354,Diego Silva,Florianópolis,SC,Potenciais,220.92,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1355,Bruno Oliveira,Curitiba,PR,Campeões,956.86,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1356,Gisele Santos,Curitiba,PR,Campeões,785.48,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1357,Elena Souza,Porto Alegre,RS,Hibernando,425.48,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1358,Bruno Pereira,Porto Alegre,RS,Campeões,1406.22,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1359,Carla Rodrigues,Florianópolis,SC,Hibernando,501.12,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1360,Carla Santos,Rio de Janeiro,RJ,Potenciais,310.74,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1361,João Silva,Porto Alegre,RS,Campeões,1502.1,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1362,Ana Costa,Florianópolis,SC,Hibernando,368.37,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1363,Bruno Rodrigues,Curitiba,PR,Hibernando,362.53,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1364,Diego Santos,Belo Horizonte,MG,Potenciais,554.27,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1365,Bruno Souza,Rio de Janeiro,RJ,Potenciais,81.84,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1366,João Silva,Salvador,BA,Hibernando,185.71,BA,GO + BA,Goiânia,True
+CUST-1367,Hugo Ferreira,São Paulo,SP,Potenciais,201.09,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1368,Carla Ferreira,Salvador,BA,Campeões,1350.64,BA,GO + BA,Goiânia,True
+CUST-1369,Hugo Silva,Curitiba,PR,Hibernando,18.41,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1370,Fabio Ferreira,Porto Alegre,RS,Potenciais,406.67,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1371,Carla Ferreira,Florianópolis,SC,Campeões,705.19,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1372,Fabio Pereira,Florianópolis,SC,Campeões,1060.95,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1373,Fabio Costa,Salvador,BA,Potenciais,517.0,BA,GO + BA,Goiânia,True
+CUST-1374,Elena Silva,Florianópolis,SC,Hibernando,382.82,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1375,Elena Santos,Belo Horizonte,MG,Potenciais,599.38,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1376,Ana Souza,Salvador,BA,Hibernando,51.22,BA,GO + BA,Goiânia,True
+CUST-1377,Elena Santos,Curitiba,PR,Campeões,928.04,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1378,Bruno Rodrigues,Rio de Janeiro,RJ,Campeões,1130.57,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1379,Ana Silva,Curitiba,PR,Potenciais,163.22,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1380,Ana Santos,Belo Horizonte,MG,Potenciais,249.24,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1381,Gisele Santos,Salvador,BA,Hibernando,72.48,BA,GO + BA,Goiânia,True
+CUST-1382,Ana Souza,Curitiba,PR,Potenciais,163.38,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1383,Ana Ferreira,Salvador,BA,Campeões,810.33,BA,GO + BA,Goiânia,True
+CUST-1384,Ana Pereira,Florianópolis,SC,Hibernando,144.37,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1385,Diego Pereira,Curitiba,PR,Campeões,832.23,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1386,Carla Ferreira,Porto Alegre,RS,Hibernando,660.9,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1387,Fabio Rodrigues,Goiânia,GO,Sem persona,33.52,GO,GO + BA,Goiânia,False
+CUST-1388,Ana Ferreira,Salvador,BA,Potenciais,560.2,BA,GO + BA,Goiânia,True
+CUST-1389,Bruno Oliveira,São Paulo,SP,Hibernando,900.49,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1390,Iara Santos,Curitiba,PR,Potenciais,588.93,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1391,Hugo Santos,Goiânia,GO,Campeões,679.47,GO,GO + BA,Goiânia,False
+CUST-1392,Bruno Oliveira,São Paulo,SP,Potenciais,236.48,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1393,Hugo Oliveira,Curitiba,PR,Hibernando,699.3,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1394,Diego Pereira,Goiânia,GO,Sem persona,609.65,GO,GO + BA,Goiânia,False
+CUST-1395,Elena Oliveira,São Paulo,SP,Potenciais,147.81,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1396,Iara Ferreira,Goiânia,GO,Hibernando,44.33,GO,GO + BA,Goiânia,False
+CUST-1397,Hugo Costa,Goiânia,GO,Potenciais,155.99,GO,GO + BA,Goiânia,False
+CUST-1398,Fabio Costa,Florianópolis,SC,Campeões,368.87,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1399,Bruno Santos,Salvador,BA,Hibernando,66.46,BA,GO + BA,Goiânia,True
+CUST-1400,Carla Ferreira,Florianópolis,SC,Potenciais,241.67,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1401,Ana Rodrigues,Porto Alegre,RS,Potenciais,326.36,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1402,Gisele Souza,Rio de Janeiro,RJ,Campeões,824.56,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1403,João Rodrigues,São Paulo,SP,Potenciais,492.54,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1404,Diego Rodrigues,São Paulo,SP,Hibernando,94.91,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1405,João Pereira,Rio de Janeiro,RJ,Hibernando,579.21,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1406,Iara Rodrigues,Rio de Janeiro,RJ,Potenciais,116.77,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1407,João Costa,Rio de Janeiro,RJ,Campeões,899.9,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1408,Elena Silva,Salvador,BA,Campeões,802.76,BA,GO + BA,Goiânia,True
+CUST-1409,Fabio Rodrigues,Curitiba,PR,Potenciais,490.98,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1410,Diego Santos,Porto Alegre,RS,Hibernando,666.3,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1411,Elena Costa,Porto Alegre,RS,Campeões,580.38,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1412,Diego Souza,Salvador,BA,Campeões,652.56,BA,GO + BA,Goiânia,True
+CUST-1413,Diego Pereira,Rio de Janeiro,RJ,Campeões,759.66,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1414,Gisele Souza,Rio de Janeiro,RJ,Hibernando,375.53,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1415,Carla Ferreira,Porto Alegre,RS,Hibernando,118.9,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1416,Carla Costa,Porto Alegre,RS,Hibernando,18.68,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1417,Elena Ferreira,Porto Alegre,RS,Potenciais,316.03,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1418,Gisele Silva,São Paulo,SP,Campeões,1203.05,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1419,Iara Souza,Curitiba,PR,Potenciais,565.16,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1420,Fabio Ferreira,Rio de Janeiro,RJ,Hibernando,81.92,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1421,Elena Silva,Florianópolis,SC,Hibernando,32.76,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1422,Ana Costa,Belo Horizonte,MG,Campeões,925.75,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1423,Carla Pereira,Belo Horizonte,MG,Sem persona,43.95,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1424,Elena Pereira,Rio de Janeiro,RJ,Potenciais,116.9,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1425,Elena Souza,Salvador,BA,Hibernando,90.9,BA,GO + BA,Goiânia,True
+CUST-1426,Bruno Oliveira,Porto Alegre,RS,Potenciais,291.86,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1427,Iara Ferreira,Porto Alegre,RS,Potenciais,207.92,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1428,Hugo Souza,Belo Horizonte,MG,Campeões,1004.31,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1429,Gisele Souza,Porto Alegre,RS,Potenciais,561.69,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1430,João Silva,Curitiba,PR,Campeões,1057.03,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1431,Hugo Oliveira,Rio de Janeiro,RJ,Hibernando,419.11,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1432,Ana Oliveira,Belo Horizonte,MG,Sem persona,16.32,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1433,Diego Rodrigues,Goiânia,GO,Sem persona,1656.04,GO,GO + BA,Goiânia,False
+CUST-1434,Iara Pereira,Salvador,BA,Hibernando,217.52,BA,GO + BA,Goiânia,True
+CUST-1435,João Pereira,Goiânia,GO,Hibernando,748.77,GO,GO + BA,Goiânia,False
+CUST-1436,Iara Pereira,Salvador,BA,Campeões,585.81,BA,GO + BA,Goiânia,True
+CUST-1437,João Silva,Florianópolis,SC,Hibernando,1138.57,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1438,Bruno Souza,São Paulo,SP,Potenciais,441.12,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1439,Bruno Costa,Florianópolis,SC,Campeões,1388.01,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1440,Elena Santos,Goiânia,GO,Potenciais,215.38,GO,GO + BA,Goiânia,False
+CUST-1441,Carla Pereira,Porto Alegre,RS,Sem persona,381.46,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1442,João Oliveira,Florianópolis,SC,Potenciais,100.23,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1443,Diego Santos,Goiânia,GO,Potenciais,442.05,GO,GO + BA,Goiânia,False
+CUST-1444,Hugo Pereira,Belo Horizonte,MG,Potenciais,74.04,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1445,Iara Rodrigues,Goiânia,GO,Hibernando,289.06,GO,GO + BA,Goiânia,False
+CUST-1446,Carla Rodrigues,Salvador,BA,Potenciais,187.51,BA,GO + BA,Goiânia,True
+CUST-1447,Diego Ferreira,Belo Horizonte,MG,Campeões,739.08,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1448,Hugo Souza,Florianópolis,SC,Potenciais,276.55,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1449,Elena Rodrigues,Rio de Janeiro,RJ,Potenciais,572.03,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1450,João Souza,Belo Horizonte,MG,Potenciais,412.94,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1451,Carla Oliveira,Salvador,BA,Campeões,853.91,BA,GO + BA,Goiânia,True
+CUST-1452,Hugo Pereira,Curitiba,PR,Campeões,757.01,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1453,Fabio Costa,Belo Horizonte,MG,Campeões,553.14,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1454,Gisele Rodrigues,Florianópolis,SC,Hibernando,230.93,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1455,Bruno Souza,Goiânia,GO,Potenciais,150.2,GO,GO + BA,Goiânia,False
+CUST-1456,Elena Silva,Rio de Janeiro,RJ,Campeões,1206.28,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1457,João Costa,Florianópolis,SC,Hibernando,11.37,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1458,Iara Souza,Curitiba,PR,Potenciais,197.56,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1459,Iara Oliveira,Florianópolis,SC,Campeões,1098.18,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1460,Hugo Santos,Goiânia,GO,Sem persona,2116.04,GO,GO + BA,Goiânia,False
+CUST-1461,Elena Souza,Rio de Janeiro,RJ,Hibernando,375.76,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1462,Iara Oliveira,Goiânia,GO,Campeões,550.16,GO,GO + BA,Goiânia,False
+CUST-1463,Fabio Silva,Belo Horizonte,MG,Campeões,652.91,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1464,Carla Silva,Goiânia,GO,Campeões,221.78,GO,GO + BA,Goiânia,False
+CUST-1465,Hugo Souza,Curitiba,PR,Potenciais,751.28,RS + SC + PR,PR + SP,São Paulo,True
+CUST-1466,Ana Rodrigues,São Paulo,SP,Campeões,921.92,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1467,Fabio Ferreira,Florianópolis,SC,Hibernando,397.28,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1468,Diego Costa,Belo Horizonte,MG,Sem persona,752.85,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1469,Bruno Oliveira,Goiânia,GO,Potenciais,479.65,GO,GO + BA,Goiânia,False
+CUST-1470,Fabio Costa,Belo Horizonte,MG,Campeões,913.59,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1471,Diego Silva,Porto Alegre,RS,Potenciais,473.88,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1472,Gisele Costa,Belo Horizonte,MG,Potenciais,98.82,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1473,João Oliveira,Porto Alegre,RS,Hibernando,73.66,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1474,Iara Oliveira,Florianópolis,SC,Hibernando,544.79,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1475,Diego Rodrigues,Goiânia,GO,Potenciais,261.65,GO,GO + BA,Goiânia,False
+CUST-1476,Diego Silva,São Paulo,SP,Potenciais,363.52,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1477,Diego Oliveira,Florianópolis,SC,Campeões,914.31,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1478,Fabio Silva,Goiânia,GO,Campeões,817.67,GO,GO + BA,Goiânia,False
+CUST-1479,Carla Oliveira,Florianópolis,SC,Potenciais,343.8,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1480,Diego Pereira,São Paulo,SP,Potenciais,337.08,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1481,Diego Oliveira,Florianópolis,SC,Hibernando,49.66,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1482,Gisele Ferreira,Salvador,BA,Potenciais,430.97,BA,GO + BA,Goiânia,True
+CUST-1483,Iara Oliveira,Belo Horizonte,MG,Campeões,711.27,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1484,Fabio Souza,Salvador,BA,Potenciais,406.72,BA,GO + BA,Goiânia,True
+CUST-1485,Diego Costa,Rio de Janeiro,RJ,Campeões,533.04,SP + RJ + MG,RJ + MG,Rio de Janeiro,False
+CUST-1486,Hugo Santos,Salvador,BA,Hibernando,520.24,BA,GO + BA,Goiânia,True
+CUST-1487,Fabio Costa,Porto Alegre,RS,Hibernando,439.2,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1488,João Oliveira,São Paulo,SP,Potenciais,677.93,SP + RJ + MG,PR + SP,São Paulo,True
+CUST-1489,Carla Rodrigues,Goiânia,GO,Sem persona,1161.39,GO,GO + BA,Goiânia,False
+CUST-1490,Ana Pereira,Porto Alegre,RS,Campeões,951.3,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1491,Hugo Oliveira,Florianópolis,SC,Hibernando,218.46,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1492,Elena Silva,Porto Alegre,RS,Hibernando,532.41,RS + SC + PR,RS + SC,Florianópolis,False
+CUST-1493,Iara Silva,Goiânia,GO,Hibernando,432.93,GO,GO + BA,Goiânia,False
+CUST-1494,Elena Oliveira,Goiânia,GO,Campeões,526.03,GO,GO + BA,Goiânia,False
+CUST-1495,Carla Oliveira,Goiânia,GO,Potenciais,365.81,GO,GO + BA,Goiânia,False
+CUST-1496,Carla Souza,Goiânia,GO,Campeões,722.26,GO,GO + BA,Goiânia,False
+CUST-1497,Ana Pereira,Goiânia,GO,Potenciais,90.36,GO,GO + BA,Goiânia,False
+CUST-1498,Iara Oliveira,Salvador,BA,Potenciais,371.3,BA,GO + BA,Goiânia,True
+CUST-1499,Diego Santos,Curitiba,PR,Sem persona,1207.67,RS + SC + PR,PR + SP,São Paulo,True
